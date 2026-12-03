@@ -1,0 +1,855 @@
+{
+  "run": "AyurParam on Modal, temperature 0.3, prompts as committed.",
+  "content_version": "0.4.0",
+  "labels": "AI-drafted, not expert-reviewed (eval/questions.yaml)",
+  "summary": {
+    "routing_accuracy": 1.0,
+    "retrieval_questions": 27,
+    "hit_at_1": 0.852,
+    "hit_at_4": 0.926,
+    "mrr": 0.898,
+    "temperature": 0.3,
+    "answers": 29,
+    "model_answer_rate": 0.862,
+    "citation_rate": 0.0,
+    "median_grounding": 0.136,
+    "rejections": [
+      "echoed_question",
+      "repetitive",
+      "too_short"
+    ],
+    "median_seconds": 6.7,
+    "current_checks": {
+      "content_version": "0.5.0",
+      "model_answer_rate": 0.862,
+      "newly_rejected": {}
+    }
+  },
+  "routing_errors": [],
+  "retrieval": [
+    {
+      "id": "sleep-1",
+      "rank": 2,
+      "top": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "sleep-2",
+      "rank": 2,
+      "top": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "sleep-3",
+      "rank": 1,
+      "top": [
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-VI-8.119"
+      ]
+    },
+    {
+      "id": "food-1",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "CS-SHA-4.39.3",
+        "BG-17.9",
+        "BG-17.10"
+      ]
+    },
+    {
+      "id": "food-2",
+      "rank": 1,
+      "top": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3"
+      ]
+    },
+    {
+      "id": "food-3",
+      "rank": 1,
+      "top": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3"
+      ]
+    },
+    {
+      "id": "food-4",
+      "rank": 1,
+      "top": [
+        "BG-17.9",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-1.24"
+      ]
+    },
+    {
+      "id": "food-5",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "BG-17.10",
+        "CS-VI-1.24",
+        "BG-17.9"
+      ]
+    },
+    {
+      "id": "routine-1",
+      "rank": 1,
+      "top": [
+        "AH-SU-2.1",
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-SHA-4.37.4"
+      ]
+    },
+    {
+      "id": "exercise-1",
+      "rank": 1,
+      "top": [
+        "AH-SU-2.11",
+        "CS-SU-7.32",
+        "CS-SU-7.31",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "yoga-1",
+      "rank": 1,
+      "top": [
+        "YS-1.2",
+        "YS-2.46",
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "breath-1",
+      "rank": 1,
+      "top": [
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "breath-2",
+      "rank": 1,
+      "top": [
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "focus-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-1.58",
+        "CS-SHA-4.37.1",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.37.4"
+      ]
+    },
+    {
+      "id": "gunas-1",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.36",
+        "CS-SU-1.57",
+        "CS-SU-1.58",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "gunas-2",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.36",
+        "CS-VI-8.119",
+        "CS-SU-11.35",
+        "CS-SU-11.54"
+      ]
+    },
+    {
+      "id": "sattva-1",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "CS-SU-7.31",
+        "CS-SU-8.29",
+        "CS-SU-1.58"
+      ]
+    },
+    {
+      "id": "sattva-2",
+      "rank": 7,
+      "top": [
+        "CS-VI-8.119",
+        "CS-SHA-4.36",
+        "CS-SHA-4.40",
+        "CS-SHA-4.39.3"
+      ]
+    },
+    {
+      "id": "dosha-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-1.57",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-8.119"
+      ]
+    },
+    {
+      "id": "types-1",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.40",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-SHA-4.36"
+      ]
+    },
+    {
+      "id": "types-2",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.37.7",
+        "CS-SU-21.36",
+        "CS-SHA-4.40"
+      ]
+    },
+    {
+      "id": "stress-1",
+      "rank": 1,
+      "top": [
+        "CS-VI-8.119",
+        "CS-SU-7.27",
+        "CS-SHA-4.39.2",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "anger-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.38.1",
+        "CS-SHA-4.37.1"
+      ]
+    },
+    {
+      "id": "anger-2",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.37.5",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "envy-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.5",
+        "CS-SHA-4.38.3",
+        "CS-SHA-4.37.2"
+      ]
+    },
+    {
+      "id": "procrast-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-8.27"
+      ]
+    },
+    {
+      "id": "kind-1",
+      "rank": 9,
+      "top": [
+        "CS-SU-11.54",
+        "YS-1.2",
+        "CS-VI-8.119",
+        "CS-SHA-4.36"
+      ]
+    }
+  ],
+  "answers": [
+    {
+      "id": "sleep-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 4.8,
+      "passages": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35"
+      ],
+      "grounding": 0.517,
+      "text": "Charaka describes sleep as essential for life, stating that it governs happiness and suffering, nourishment and emaciation, strength and weakness, knowledge and ignorance, life and death. Proper sleep promotes health and longevity, while improper sleep leads to disease and shortened lifespan.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "sleep-2",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 44.5,
+      "passages": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.126,
+      "text": "Sleeping well depends on many factors, including your routine, environment, diet, and mental state. Here are some tips to help you sleep better:\n1. Stick to a regular sleep schedule: Going to bed and waking up at the same time every day helps regulate your body’s internal clock, making it easier to fall asleep and wake up naturally.\n2. Create a relaxing bedtime routine: Engage in calming activities before bed, such as reading a book, taking a warm bath, or practicing relaxation techniques like deep breathing or meditation.\n3. Make your bedroom conducive to sleep: Ensure your sleeping environment is quiet, dark, and cool. Use earplugs, blackout curtains, and white noise machines if necessary.\n4. Limit exposure to screens before bedtime: The blue light emitted by smartphones, tablets, and computers can interfere with your ability to fall asleep. Try to avoid using these devices at least an hour before bedtime.\n5. Avoid caffeine and heavy meals close to bedtime: Both caffeine and heavy meals can disrupt your ability to fall asleep easily.\n6. Exercise regularly: Physical activity can help you fall asleep faster and enjoy deeper sleep. However, try to avoid vigorous exercise close to bedtime.\n7. Manage stress and anxiety: Practice stress-reduction techniques like mindfulness, journaling, or engaging in hobbies you enjoy.\n8. Pay attention to what you eat: Avoid large meals, spicy foods, and digestive stimulants within a few hours of bedtime.\n9. Limit",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "sleep-3",
+      "mode": "general",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 7.2,
+      "passages": [
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-VI-8.119"
+      ],
+      "grounding": 0.231,
+      "text": "चरक के अनुसार, नींद शरीर और मन दोनों के लिए आवश्यक है। इसे 'जीवन' कहा गया है क्योंकि इसके बिना जीवन संभव नहीं है। नींद शरीर को बल देती है, मन को शांत करती है और ओजस् (ojas) की रक्षा करती है। लेकिन अतिनिद्रा या अनिद्रा दोनों हानिकारक हैं।",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "food-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 7.1,
+      "passages": [
+        "BG-17.8",
+        "CS-SHA-4.39.3",
+        "BG-17.9",
+        "BG-17.10"
+      ],
+      "grounding": 0.07,
+      "text": "Sattvic foods include fresh fruits, vegetables, whole grains, legumes, nuts, seeds, dairy products, and herbal teas. These foods are typically light, easy to digest, and promote clarity, calmness, and balance in the mind and body. They are often consumed in moderation, with gratitude and mindfulness. Examples include brown rice, quinoa, sweet potatoes, avocados, kale, blueberries, almonds, ghee, and chamomile tea. Avoid processed foods, sugar, caffeine, alcohol, and other items that can cloud the mind and disrupt mental equilibrium.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "food-2",
+      "mode": "result",
+      "lang": "en",
+      "source": "template",
+      "problems": [
+        "repetitive"
+      ],
+      "cited": [
+        "CS-VI-1.24",
+        "AH-SU-2.11"
+      ],
+      "cited_relevant": true,
+      "seconds": 8.1,
+      "passages": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.935,
+      "text": "Here is what the classical texts say:\n• These are the rules of eating, best by their very nature for the healthy and for some who are ill, when followed at the proper time: eat food that is warm, unctuous, in the right quantity, after the previous meal is digested, not of opposing potencies, in a pleasant place with all the right utensils, not too fast, not too slow, without talking or laughing, with the mind on the food, and with due regard for oneself. [ref:CS-VI-1.24]\n• Exercise should be taken to half of one's strength by those who are strong and eat unctuous food. [ref:AH-SU-2.11]"
+    },
+    {
+      "id": "food-3",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 4.0,
+      "passages": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3"
+      ],
+      "grounding": 0.2,
+      "text": "Eat your meals slowly, taking small mouthfuls at a time. Eat while you are sitting upright and calm. Don't talk or laugh while eating. Try to chew each mouthful 20 times before swallowing. This will allow the stomach to secrete the right amount of digestive juices.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "food-4",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 5.4,
+      "passages": [
+        "BG-17.9",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-1.24"
+      ],
+      "grounding": 0.128,
+      "text": "Spicy foods can aggravate Pitta dosha, which governs heat and metabolism. Excess Pitta can lead to irritability, anger, and inflammation in the body, including the mind. While small amounts may stimulate digestion, regular consumption of spicy foods can disturb mental balance. It's important to maintain a diet that supports both physical and mental well-being.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "food-5",
+      "mode": "general",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 6.7,
+      "passages": [
+        "BG-17.8",
+        "BG-17.10",
+        "CS-VI-1.24",
+        "BG-17.9"
+      ],
+      "grounding": 0.261,
+      "text": "सात्त्विक भोजन वे हैं जो शुद्ध, हल्के, स्वादिष्ट, पौष्टिक और मन को प्रसन्न करने वाले हों। इनमें ताजे फल, सब्जियाँ, दालें, दूध, घी, चावल, रोटी आदि शामिल हैं। ये शरीर और मन दोनों को संतुलित रखते हैं।",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "routine-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 6.1,
+      "passages": [
+        "AH-SU-2.1",
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-SHA-4.37.4"
+      ],
+      "grounding": 0.222,
+      "text": "A good morning routine includes waking up during brāhma muhūrta (before sunrise), which aligns with natural rhythms and enhances vitality. One should attend to personal hygiene and bodily care before completing a cleansing routine. Afterward, engage in self-reflection and meditation to cultivate mental clarity and emotional balance. This practice supports overall health by promoting physical well-being, mental focus, and spiritual awareness.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "exercise-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 3.7,
+      "passages": [
+        "AH-SU-2.11",
+        "CS-SU-7.32",
+        "CS-SU-7.31",
+        "CS-SHA-4.38.4"
+      ],
+      "grounding": 0.136,
+      "text": "Exercise should be done up to half of one’s capacity, according to the classical texts. For example, if you can talk comfortably while exercising, then you have exercised moderately. If you cannot speak at all, then you have over-exercised.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "yoga-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "template",
+      "problems": [
+        "too_short"
+      ],
+      "cited": [
+        "YS-1.2",
+        "YS-2.46"
+      ],
+      "cited_relevant": true,
+      "seconds": 1.0,
+      "passages": [
+        "YS-1.2",
+        "YS-2.46",
+        "YS-2.49"
+      ],
+      "grounding": 0.727,
+      "text": "Here is what the classical texts say:\n• Yoga is the stilling of the movements of the mind. [ref:YS-1.2]\n• Posture (āsana) should be steady and comfortable. [ref:YS-2.46]"
+    },
+    {
+      "id": "breath-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 3.4,
+      "passages": [
+        "YS-2.49"
+      ],
+      "grounding": 0.025,
+      "text": "Breathing practices regulate the flow of prana, which governs mental activity and emotional stability. By practicing pranayama, one can calm the mind, reduce anxiety, and improve concentration. It also helps balance the doshas, especially Vata, which when imbalanced causes restlessness and insomnia. Regular practice enhances overall well-being and supports spiritual growth.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "breath-2",
+      "mode": "general",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 2.7,
+      "passages": [
+        "YS-2.49"
+      ],
+      "grounding": 0.118,
+      "text": "प्राणायाम वह क्रिया है जिसमें श्वास लेने और छोड़ने की गति को नियंत्रित किया जाता है। यह मन की स्थिरता लाने और चित्त वृत्तियों को शांत करने में सहायक होता है।",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "focus-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 29.1,
+      "passages": [
+        "CS-SU-1.58",
+        "CS-SHA-4.37.1",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.37.4",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.085,
+      "text": "To improve your focus and memory, you should follow these steps:\n1. Meditate daily to increase your sattva and reduce rajas and tamas.\n2. Practice yoga regularly to enhance your mental clarity and concentration.\n3. Engage in regular physical exercise to boost your overall health and energy levels.\n4. Maintain a balanced diet rich in fruits, vegetables, whole grains, and lean proteins to support brain function.\n5. Prioritize adequate sleep each night to allow your mind to rest and rejuvenate.\n6. Limit exposure to digital devices and screens before bedtime to promote better sleep quality.\n7. Set clear goals and create structured routines to help maintain organization and productivity.\n8. Practice mindfulness and meditation techniques to cultivate present-moment awareness and reduce stress.\n9. Engage in activities that challenge your cognitive abilities, such as puzzles or learning new skills, to stimulate your brain.\n10. Seek social connections and engage in meaningful interactions to foster emotional well-being and support networks.\nBy incorporating these practices into your daily life, you will gradually develop stronger focus and memory abilities.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "gunas-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 26.0,
+      "passages": [
+        "CS-SHA-4.36",
+        "CS-SU-1.57",
+        "CS-SU-1.58",
+        "CS-SU-11.35"
+      ],
+      "grounding": 0.127,
+      "text": "The three Gunas are fundamental qualities of the mind that govern all psychological states and behaviors. They are:\n\nSattva Guna: This quality represents purity, clarity, balance, and wisdom. It is associated with harmony, peace, and a deep sense of well-being. A sattvic mind is able to perceive reality accurately and make decisions that support health and happiness.\n\nRajas Guna: This quality embodies activity, passion, and change. It drives action, desire, and restlessness. When dominant, rajasic minds are often driven by attachment, craving, and agitation, which can lead to stress and imbalanced lifestyle choices.\n\nTamas Guna: This quality signifies inertia, darkness, and resistance to change. It brings about dullness, ignorance, and lethargy. A tamasic mind may experience confusion, depression, and disinterest in healthy activities, potentially leading to unhealthy habits and lack of self-care.\n\nIn Ayurveda, health of the mind (Manas) depends on the predominance of Sattva over Rajas and Tamas. Cultivating Sattva through diet, daily routine, ethical living, and meditation helps maintain mental equilibrium and supports overall physical health. Treatments for mental disorders often aim to increase Sattva while reducing excess Rajas and Tamas.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "gunas-2",
+      "mode": "general",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 8.6,
+      "passages": [
+        "CS-SHA-4.36",
+        "CS-VI-8.119",
+        "CS-SU-11.35",
+        "CS-SU-11.54"
+      ],
+      "grounding": 0.333,
+      "text": "तीन गुण हैं: सत्त्व, रज और तम। ये सभी जीवों के मूल भाव हैं। जब ये अपने स्वाभाविक रूप में रहते हैं तो सब कुछ ठीक रहता है। लेकिन जब वे विकृत हो जाते हैं तो दुःख उत्पन्न होता है। यही तीनों गुण हैं।",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "sattva-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 19.0,
+      "passages": [
+        "BG-17.8",
+        "CS-SU-7.31",
+        "CS-SU-8.29",
+        "CS-SU-1.58",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.087,
+      "text": "To increase sattva, you need to focus on your diet, daily routine, and activities. Eat fresh, natural foods like fruits, vegetables, whole grains, and lean proteins. Avoid processed foods, alcohol, caffeine, and sugar, which can all increase rajas or tamas. Establish a regular daily routine that includes time for sleep, exercise, work, relaxation, and spiritual practices like meditation or prayer. Engage in activities that bring you joy and a sense of purpose, such as volunteering, hobbies, or creative pursuits. Practice mindfulness and self-reflection to cultivate clarity and inner peace. Surround yourself with positive influences and seek out experiences that promote personal growth and spiritual development. Remember, increasing sattva is a gradual process that requires patience and consistency.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "sattva-2",
+      "mode": "result",
+      "lang": "hi",
+      "source": "template",
+      "problems": [
+        "echoed_question",
+        "repetitive"
+      ],
+      "cited": [
+        "CS-VI-8.119",
+        "CS-SHA-4.36"
+      ],
+      "cited_relevant": false,
+      "seconds": 52.2,
+      "passages": [
+        "CS-VI-8.119",
+        "CS-SHA-4.36",
+        "CS-SHA-4.40",
+        "CS-SHA-4.39.3",
+        "CS-SHA-4.37.2"
+      ],
+      "grounding": 0.981,
+      "text": "शास्त्रीय ग्रंथ यह कहते हैं:\n• सत्त्व मन को कहते हैं; आत्मा के संयोग से यह शरीर का संचालन करता है। बल के भेद से यह तीन प्रकार का है: प्रवर, मध्य और अवर, और इसी से मनुष्य प्रवर, मध्य या अवर सत्त्व वाले होते हैं। प्रवर सत्त्व वाले छोटे शरीर के होते हुए भी सत्त्व गुण की विशेषता से बड़ी आंतरिक या बाहरी पीड़ाओं में भी अविचलित दिखते हैं। मध्य सत्त्व वाले दूसरों को देखकर स्वयं को सँभालते हैं या दूसरों द्वारा सँभाले जाते हैं। अवर सत्त्व वाले न स्वयं से, न दूसरों से सँभल पाते हैं; बड़े शरीर के होते हुए भी छोटी पीड़ा नहीं सह पाते, और भय, शोक, लोभ, मोह व मान से शीघ्र अभिभूत हो जाते हैं। (अंतिम भाग संक्षिप्त।) [ref:CS-VI-8.119]\n• सत्त्व (मन) तीन प्रकार का है: शुद्ध, राजस और तामस। शुद्ध सत्त्व कल्याणकारी अंश के कारण निर्दोष कहा गया है; राजस सत्त्व रोष के अंश के कारण सदोष है; और तामस सत्त्व भी मोह के अंश के कारण सदोष है। तारतम्य और शरीर-योनि के भेद से इन तीनों के असंख्य भेद हैं, क्योंकि शरीर मन का अनुसरण करता है और मन शरीर का। इसलिए उदाहरण के रूप में सत्त्व के कुछ भेद उनकी समानता के आधार पर बताए जाते हैं। [ref:CS-SHA-4.36]"
+    },
+    {
+      "id": "dosha-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 3.8,
+      "passages": [
+        "CS-SU-1.57",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-8.119"
+      ],
+      "grounding": 0.438,
+      "text": "The doshas of the mind are Rajas and Tamas. They are often referred to as the mental doshas. They are not the same as the biological doshas of Vata, Pitta, and Kapha.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "types-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "template",
+      "problems": [
+        "too_short"
+      ],
+      "cited": [
+        "CS-SHA-4.40",
+        "YS-1.2"
+      ],
+      "cited_relevant": true,
+      "seconds": 2.1,
+      "passages": [
+        "CS-SHA-4.40",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.942,
+      "text": "Here is what the classical texts say:\n• Thus a part of the countless varieties of the three kinds of satva has been explained. The pure satva is of seven kinds, resembling Brahmā, the ṛṣis, Śakra (Indra), Yama, Varuṇa, Kubera and the Gandharvas; the rājasa is of six kinds, resembling the daityas, piśācas, rākṣasas, serpents, pretas and birds; and the tāmasa is of three kinds, resembling animals, fish and plants. It has also been shown how each should be cared for according to their satva. [ref:CS-SHA-4.40]\n• Yoga is the stilling of the movements of the mind. [ref:YS-1.2]"
+    },
+    {
+      "id": "types-2",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 6.2,
+      "passages": [
+        "CS-SHA-4.37.7",
+        "CS-SU-21.36",
+        "CS-SHA-4.40"
+      ],
+      "grounding": 0.139,
+      "text": "The Gandharva type is a combination of sattva and rajas. They are artistic, creative, sensitive, musical, graceful, charming, affectionate, and enjoy beauty and pleasure. They may have a tendency towards lust, attachment, and emotional instability due to rajas. They may also possess creativity and inspiration, which can lead to success in arts and music if guided properly.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "stress-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 5.8,
+      "passages": [
+        "CS-VI-8.119",
+        "CS-SU-7.27",
+        "CS-SHA-4.39.2",
+        "CS-SHA-4.38.4",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.143,
+      "text": "You need to use your routine to keep yourself grounded. Your routine will help you focus on what needs to get done each day. It will also help you stay organized and prevent you from feeling overwhelmed.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "anger-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 10.7,
+      "passages": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.38.1",
+        "CS-SHA-4.37.1",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.136,
+      "text": "Anger is a rajasika emotion that disturbs the mind and body. It arises from the disturbance of Sadhaka Pitta and Prana Vata, leading to increased heart rate, elevated blood pressure, and impaired judgment. According to Charaka, uncontrolled anger can lead to various diseases including hypertension, digestive disorders, and even heart disease. Therefore, managing anger is crucial for maintaining mental and physical health.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "anger-2",
+      "mode": "result",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 8.6,
+      "passages": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.37.5",
+        "CS-SHA-4.38.4",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.056,
+      "text": "चरक कहते हैं कि क्रोध पर नियंत्रण रखना चाहिए। यह न तो अच्छा है न बुरा, बल्कि इसे दबाया जाना चाहिए। इससे मन की स्थिरता बनी रहती है और पित्त दोष का विकृति नहीं होती।",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "envy-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 11.1,
+      "passages": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.5",
+        "CS-SHA-4.38.3",
+        "CS-SHA-4.37.2"
+      ],
+      "grounding": 0.047,
+      "text": "To manage jealousy and greed, first recognize them as manifestations of Rajas Guna and Tamas Guna imbalance. Jealousy often arises from insecurity and fear of loss, while greed stems from an insatiable desire for more, regardless of need. Both cloud judgment and lead to stress, which can aggravate Vata and Pitta Doshas. To address jealousy, cultivate self-confidence through positive affirmations and focus on personal strengths rather than external comparisons. For greed, practice contentment by engaging in acts of generosity and mindfulness about consumption. Establish a routine that includes meditation and Pranayama to stabilize the mind and enhance clarity. Encourage open communication about feelings without judgment, fostering emotional resilience. Remember, these emotions are natural but must be managed wisely to maintain mental health.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "procrast-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 2.7,
+      "passages": [
+        "CS-SU-8.27",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.167,
+      "text": "You need to take control of your mind. Do daily meditation and pray to God to help you gain control over your mind.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "kind-1",
+      "mode": "general",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 10.4,
+      "passages": [
+        "CS-SU-11.54",
+        "YS-1.2",
+        "CS-VI-8.119",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.125,
+      "text": "Kindness matters for the mind because it helps to balance the rajas and tamas qualities, which can lead to mental agitation and dullness. When we practice kindness, we focus on the well-being of others, which can help us to become more aware of our thoughts and actions, and develop compassion and empathy. This can lead to improved mental health and emotional stability. In addition, acts of kindness have been shown to release endorphins and other feel-good chemicals in the brain, which can further enhance mood and overall well-being.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "vague-1",
+      "mode": "result",
+      "lang": "en",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 5.6,
+      "passages": [
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.028,
+      "text": "Arsha means you have a sattvic mind, which is associated with clarity, wisdom, and dedication to learning and self-improvement. This indicates that you likely possess a disciplined mindset, good memory, and a tendency towards routine and adherence to rules or vows. Your mental state supports growth and spiritual practices, making you suited for roles that require knowledge retention and ethical conduct.",
+      "rejected_by_current_checks": []
+    },
+    {
+      "id": "vague-2",
+      "mode": "result",
+      "lang": "hi",
+      "source": "model",
+      "problems": [],
+      "cited": [],
+      "cited_relevant": false,
+      "seconds": 8.2,
+      "passages": [
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.36"
+      ],
+      "grounding": 0.382,
+      "text": "इस श्लोक का अर्थ यह है कि मन की प्रकृति तीन प्रकार की होती है — शुद्ध, राजस और तामस। शुद्ध सत्त्व मन निर्दोष होता है क्योंकि वह शुभ कार्यों को जन्म देता है, जबकि राजस और तामस मन दोषपूर्ण होते हैं क्योंकि वे क्रोध, अज्ञान आदि को जन्म देते हैं। मन की स्थिति व्यक्ति के व्यवहार और स्वास्थ्य पर गहरा प्रभाव डालती है।",
+      "rejected_by_current_checks": []
+    }
+  ]
+}

@@ -1,0 +1,447 @@
+# Personalised Ahara / Vihara / Yoga / Mudra / Achara / Sattva recommendations.
+#
+# `library` holds the practices. Every practice must cite at least one corpus passage (`sources`).
+# `rules` say which practices apply to which profile. The engine applies every matching rule,
+# removes practices contraindicated by the user's stated conditions or diet, orders by priority,
+# and keeps at most `max_per_category` per category.
+#
+# These are general wellness practices, not treatment. Practices that strain the body or breath
+# list the conditions that rule them out.
+
+version: "0.1.0"
+status: draft
+reviewed_by: null
+
+facet_high_threshold: 0.65
+facet_low_threshold: 0.4
+max_per_category: 3
+plan_days: 7
+plan_foundation: [VIH-SLEEP, AHA-MINDFUL, YOG-BREATH, SAT-REFLECT, ACH-TRUTH, YOG-ASANA, ACH-SHARE]
+
+diets:
+  - { id: vegetarian,  label: { en: "Vegetarian",  hi: "शाकाहारी" } }
+  - { id: vegan,       label: { en: "Vegan",       hi: "वीगन" } }
+  - { id: jain,        label: { en: "Jain",        hi: "जैन" } }
+  - { id: eggetarian,  label: { en: "Eggetarian",  hi: "अंडाहारी" } }
+  - { id: non_veg,     label: { en: "Non-vegetarian", hi: "मांसाहारी" } }
+  - { id: dairy_free,  label: { en: "No dairy",    hi: "डेयरी नहीं" } }
+
+conditions:
+  - { id: pregnancy,       label: { en: "Pregnant",                 hi: "गर्भावस्था" } }
+  - { id: hypertension,    label: { en: "High blood pressure",      hi: "उच्च रक्तचाप" } }
+  - { id: heart_condition, label: { en: "Heart condition",          hi: "हृदय रोग" } }
+  - { id: back_pain,       label: { en: "Back or neck pain",        hi: "कमर या गर्दन दर्द" } }
+  - { id: knee_pain,       label: { en: "Knee or joint pain",       hi: "घुटने या जोड़ों का दर्द" } }
+  - { id: recent_surgery,  label: { en: "Recent surgery or injury", hi: "हाल में सर्जरी या चोट" } }
+
+library:
+  # ── Ahara: food habits ──
+  - id: AHA-REGULAR
+    category: ahara
+    title: { en: "Warm meals at regular times", hi: "नियमित समय पर गर्म भोजन" }
+    text:
+      en: "Eat freshly cooked, warm meals at about the same times each day, and eat again only once the last meal feels digested."
+      hi: "प्रतिदिन लगभग एक ही समय पर ताज़ा पका, गर्म भोजन करें, और पिछला भोजन पच जाने पर ही दोबारा खाएँ।"
+    why:
+      en: "Charaka's rules of eating start with warm food, eaten after the previous meal is digested."
+      hi: "चरक के भोजन-विधि नियम गर्म भोजन और पिछले भोजन के पचने के बाद खाने से शुरू होते हैं।"
+    sources: [CS-VI-1.24]
+    status: draft
+
+  - id: AHA-MINDFUL
+    category: ahara
+    title: { en: "Eat with attention", hi: "ध्यान से भोजन" }
+    text:
+      en: "Have at least one meal a day without your phone or screen. Eat neither too fast nor too slow, and notice the taste."
+      hi: "दिन में कम से कम एक भोजन बिना फ़ोन या स्क्रीन के करें। न बहुत जल्दी, न बहुत धीरे खाएँ और स्वाद पर ध्यान दें।"
+    why:
+      en: "Classically, food is eaten with the mind on it (tanmanā), not hurried and not while chatting or laughing."
+      hi: "शास्त्र में भोजन मन लगाकर (तन्मना) करने को कहा गया है, जल्दबाज़ी या बातचीत करते हुए नहीं।"
+    sources: [CS-VI-1.24]
+    status: draft
+
+  - id: AHA-MEASURE
+    category: ahara
+    title: { en: "Eat in measure", hi: "मात्रा में भोजन" }
+    text:
+      en: "Stop when you feel about three-quarters full. Keep a glass of water and a short pause before second helpings."
+      hi: "जब लगभग तीन-चौथाई पेट भरा लगे, तब रुक जाएँ। दोबारा परोसने से पहले थोड़ा पानी और एक छोटा विराम लें।"
+    why:
+      en: "Eating in the right quantity (mātrāvat) is one of Charaka's core rules of eating."
+      hi: "सही मात्रा में भोजन (मात्रावत्) चरक के मूल भोजन-नियमों में से एक है।"
+    sources: [CS-VI-1.24]
+    status: draft
+
+  - id: AHA-SATTVIC
+    category: ahara
+    title: { en: "Fresh, wholesome food", hi: "ताज़ा, पौष्टिक भोजन" }
+    text:
+      en: "Build meals around fresh, naturally tasty foods: seasonal fruit and vegetables, whole grains, pulses, nuts, and milk or a plant milk if you take it."
+      hi: "भोजन को ताज़े, स्वाभाविक रूप से स्वादिष्ट खाद्य पर आधारित करें: मौसमी फल-सब्ज़ियाँ, साबुत अनाज, दालें, मेवे, और यदि लेते हों तो दूध या वनस्पति दूध।"
+    why:
+      en: "Food that is fresh, nourishing and pleasant is described as dear to the sāttvika mind."
+      hi: "ताज़ा, पोषक और मनभावन भोजन सात्त्विक मन को प्रिय बताया गया है।"
+    sources: [BG-17.8]
+    status: draft
+
+  - id: AHA-LESS-SHARP
+    category: ahara
+    title: { en: "Go easy on fiery food", hi: "तीखे भोजन में संयम" }
+    text:
+      en: "Cut back on very spicy, sour, salty or scalding food, and keep coffee or energy drinks before early afternoon."
+      hi: "बहुत तीखा, खट्टा, नमकीन या अत्यधिक गर्म भोजन कम करें, और कॉफ़ी या एनर्जी ड्रिंक दोपहर से पहले तक ही सीमित रखें।"
+    why:
+      en: "Excessively pungent, sour, salty and hot food is described as favoured by the rājasa mind and as bringing restlessness."
+      hi: "अत्यधिक कटु, अम्ल, लवण और उष्ण भोजन राजस मन को प्रिय और अशांति लाने वाला बताया गया है।"
+    sources: [BG-17.9]
+    status: draft
+
+  - id: AHA-LESS-STALE
+    category: ahara
+    title: { en: "Less stale and heavy food", hi: "बासी और भारी भोजन कम" }
+    text:
+      en: "Prefer food cooked the same day. Cut back on leftovers kept for long, deep-fried snacks and heavily processed food."
+      hi: "उसी दिन पका भोजन लें। देर से रखा बचा भोजन, तले हुए नाश्ते और अत्यधिक प्रोसेस्ड भोजन कम करें।"
+    why:
+      en: "Stale, tasteless and long-kept food is described as favoured by the tāmasa mind."
+      hi: "बासी, स्वादहीन और देर से रखा भोजन तामस मन को प्रिय बताया गया है।"
+    sources: [BG-17.10]
+    status: draft
+
+  # ── Vihara: daily routine ──
+  - id: VIH-SLEEP
+    category: vihara
+    title: { en: "A steady sleep window", hi: "नियमित नींद का समय" }
+    text:
+      en: "Sleep and wake at the same times, even on weekends, and put screens away 45 minutes before bed."
+      hi: "सप्ताहांत पर भी एक ही समय पर सोएँ और उठें, और सोने से 45 मिनट पहले स्क्रीन दूर रख दें।"
+    why:
+      en: "Sleep is one of the three pillars of life, and timely sleep is linked with happiness and strength."
+      hi: "निद्रा जीवन के तीन स्तंभों में से एक है, और समय पर नींद सुख और बल से जुड़ी है।"
+    sources: [CS-SU-11.35, CS-SU-21.36]
+    status: draft
+
+  - id: VIH-MORNING
+    category: vihara
+    title: { en: "An early, bright start", hi: "जल्दी और उजली शुरुआत" }
+    text:
+      en: "Wake a little earlier than now, step into daylight within 30 minutes, and leave your phone off for the first 15 minutes."
+      hi: "अभी से थोड़ा पहले उठें, 30 मिनट के भीतर धूप या रोशनी में जाएँ, और पहले 15 मिनट फ़ोन बंद रखें।"
+    why:
+      en: "Ayurvedic daily routine begins by rising early, in brāhma muhūrta."
+      hi: "आयुर्वेदिक दिनचर्या ब्राह्म मुहूर्त में जल्दी उठने से शुरू होती है।"
+    sources: [AH-SU-2.1]
+    status: draft
+
+  - id: VIH-MOVE
+    category: vihara
+    title: { en: "Move every day, at half effort", hi: "रोज़ व्यायाम, आधी शक्ति से" }
+    text:
+      en: "Get 20 to 30 minutes of brisk walking, cycling or sport daily. Stop while it still feels comfortable, not exhausting."
+      hi: "प्रतिदिन 20–30 मिनट तेज़ चलना, साइकिल या खेल करें। थकान से पहले, आराम महसूस होते ही रुक जाएँ।"
+    why:
+      en: "Exercise brings lightness, capacity for work and steadiness, and is advised to half one's strength."
+      hi: "व्यायाम लाघव, कार्य-क्षमता और स्थिरता देता है, और इसे आधी शक्ति तक करने की सलाह है।"
+    sources: [CS-SU-7.32, AH-SU-2.11]
+    contraindications: [recent_surgery, heart_condition]
+    status: draft
+
+  - id: VIH-SCREEN
+    category: vihara
+    title: { en: "Boundaries for your senses", hi: "इंद्रियों के लिए सीमाएँ" }
+    text:
+      en: "Set a daily limit for social media or games, and keep your phone outside the bedroom at night."
+      hi: "सोशल मीडिया या गेम के लिए दैनिक सीमा तय करें, और रात में फ़ोन शयनकक्ष से बाहर रखें।"
+    why:
+      en: "Good conduct (sadvṛtta) asks us not to become a slave to the senses."
+      hi: "सद्वृत्त हमें इंद्रियों का दास न बनने को कहता है।"
+    sources: [CS-SU-8.27]
+    status: draft
+
+  # ── Yoga: mind-body practice ──
+  - id: YOG-ASANA
+    category: yoga
+    title: { en: "Steady, easy postures", hi: "स्थिर और सुखद आसन" }
+    text:
+      en: "Do 15 minutes of gentle postures (for example Tadasana, Vrikshasana, cat-cow and Balasana), holding each where it feels steady and comfortable."
+      hi: "15 मिनट सौम्य आसन करें (जैसे ताड़ासन, वृक्षासन, मार्जरासन और बालासन), हर आसन को वहीं तक रखें जहाँ वह स्थिर और सुखद लगे।"
+    why:
+      en: "Patanjali defines āsana as steady and comfortable, not strained."
+      hi: "पतंजलि आसन को स्थिर और सुखद बताते हैं, तनावपूर्ण नहीं।"
+    sources: [YS-2.46]
+    contraindications: [recent_surgery]
+    status: draft
+
+  - id: YOG-SURYA
+    category: yoga
+    title: { en: "Slow Surya Namaskar", hi: "धीमा सूर्य नमस्कार" }
+    text:
+      en: "Do 3 to 6 slow rounds of Surya Namaskar in the morning, matching each movement to a breath."
+      hi: "सुबह सूर्य नमस्कार के 3–6 धीमे चक्र करें, हर गति को एक श्वास के साथ मिलाते हुए।"
+    why:
+      en: "A steady, rhythmic practice lifts heaviness while staying within comfort."
+      hi: "स्थिर, लयबद्ध अभ्यास सुखद सीमा में रहते हुए भारीपन दूर करता है।"
+    sources: [YS-2.46]
+    contraindications: [pregnancy, hypertension, heart_condition, back_pain, knee_pain, recent_surgery]
+    status: draft
+
+  - id: YOG-BREATH
+    category: yoga
+    title: { en: "Alternate-nostril breathing", hi: "अनुलोम-विलोम" }
+    text:
+      en: "Sit tall for 5 minutes of gentle Anulom Vilom: breathe in through one nostril and out through the other, slowly, with no breath-holding."
+      hi: "5 मिनट सीधे बैठकर सौम्य अनुलोम-विलोम करें: एक नासिका से श्वास लें और दूसरी से धीरे-धीरे छोड़ें, श्वास रोके बिना।"
+    why:
+      en: "Prāṇāyāma, regulating the flow of breath, follows a steady posture."
+      hi: "स्थिर आसन के बाद प्राणायाम, अर्थात श्वास-प्रश्वास की गति का नियमन, आता है।"
+    sources: [YS-2.49]
+    status: draft
+
+  - id: YOG-BHRAMARI
+    category: yoga
+    title: { en: "Humming-bee breath", hi: "भ्रामरी प्राणायाम" }
+    text:
+      en: "When you feel heated or rushed, do 5 to 7 rounds of Bhramari: breathe in, then hum softly on a long out-breath."
+      hi: "जब गुस्सा या जल्दबाज़ी महसूस हो, भ्रामरी के 5–7 चक्र करें: श्वास लें, फिर लंबी श्वास छोड़ते हुए धीमे गुनगुनाएँ।"
+    why:
+      en: "Lengthening the out-breath is a simple way of regulating the breath and settling the mind."
+      hi: "श्वास छोड़ने को लंबा करना श्वास-नियमन और मन को शांत करने का सरल उपाय है।"
+    sources: [YS-2.49]
+    status: draft
+
+  - id: YOG-BHASTRIKA
+    category: yoga
+    title: { en: "Energising breath, gently", hi: "सौम्य भस्त्रिका" }
+    text:
+      en: "On sluggish mornings, take 10 to 20 slightly quicker, fuller breaths through the nose, then rest. Stop if you feel dizzy."
+      hi: "सुस्त सुबह में नाक से 10–20 थोड़ी तेज़, गहरी श्वासें लें, फिर विश्राम करें। चक्कर आए तो रुक जाएँ।"
+    why:
+      en: "Regulated breathing can be used to lift heaviness as well as to calm."
+      hi: "नियमित श्वास का उपयोग शांत करने के साथ भारीपन दूर करने के लिए भी किया जा सकता है।"
+    sources: [YS-2.49]
+    contraindications: [pregnancy, hypertension, heart_condition, recent_surgery]
+    status: draft
+
+  - id: YOG-MEDITATE
+    category: yoga
+    title: { en: "Ten minutes of stillness", hi: "दस मिनट का मौन" }
+    text:
+      en: "Sit for 10 minutes and rest your attention on your breath. When the mind wanders, gently bring it back. That return is the practice."
+      hi: "10 मिनट बैठें और ध्यान श्वास पर टिकाएँ। मन भटके तो धीरे से वापस लाएँ। यह लौटना ही अभ्यास है।"
+    why:
+      en: "Yoga is defined as the settling of the movements of the mind."
+      hi: "योग को चित्त की वृत्तियों के निरोध के रूप में परिभाषित किया गया है।"
+    sources: [YS-1.2]
+    status: draft
+
+  - id: YOG-REST
+    category: yoga
+    title: { en: "Deep rest (Shavasana)", hi: "गहन विश्राम (शवासन)" }
+    text:
+      en: "Lie down for 10 minutes, relax each part of the body from toes to head, and let the breath be slow and natural."
+      hi: "10 मिनट लेटें, पैरों से सिर तक हर अंग को ढीला छोड़ें, और श्वास को धीमी व स्वाभाविक रहने दें।"
+    why:
+      en: "A steady, comfortable posture with a quiet mind is the base of yoga."
+      hi: "स्थिर, सुखद मुद्रा और शांत मन योग का आधार है।"
+    sources: [YS-2.46, YS-1.2]
+    status: draft
+
+  # ── Mudra: hand gestures used as a cue for attention ──
+  # The hand gestures below come from later yoga practice. They are NOT described in Charaka or the
+  # Yoga Sutra, and the `why` text says so. The cited passages support only the seated stillness,
+  # settled attention or conduct each one is paired with. No health effect is claimed for any gesture.
+  - id: MUD-JNANA
+    category: mudra
+    title: { en: "Jnana mudra while sitting tall", hi: "सीधे बैठकर ज्ञान मुद्रा" }
+    text:
+      en: "Sit upright and let the tips of your thumb and index finger touch, other fingers relaxed, hands resting on your knees. Breathe slowly for 5 minutes. Keep your eyes softly open if you tend to feel drowsy."
+      hi: "सीधे बैठें, अँगूठे और तर्जनी के सिरे को मिलाएँ, बाकी उँगलियाँ ढीली रखें और हाथ घुटनों पर रखें। 5 मिनट धीरे-धीरे श्वास लें। यदि नींद आती हो तो आँखें हल्की खुली रखें।"
+    why:
+      en: "The hand gesture comes from later yoga practice, not from Charaka. Here it is simply a cue for the steady, comfortable seat and settled attention that the Yoga Sutra describes."
+      hi: "यह हस्त-मुद्रा बाद की योग परंपरा से है, चरक से नहीं। यहाँ यह केवल उस स्थिर, सुखद आसन और शांत ध्यान का संकेत है जिसका वर्णन योगसूत्र में है।"
+    sources: [YS-2.46, YS-1.2]
+    status: draft
+
+  - id: MUD-DHYANA
+    category: mudra
+    title: { en: "Dhyana mudra for a restless mind", hi: "चंचल मन के लिए ध्यान मुद्रा" }
+    text:
+      en: "Rest your right hand in your left palm in your lap, thumb tips lightly touching. Sit for 5 minutes. If your thumbs drift apart, your attention has usually drifted too, so bring both back gently."
+      hi: "दाहिना हाथ बाएँ हाथ की हथेली में गोद में रखें, दोनों अँगूठों के सिरे हल्के से मिले हों। 5 मिनट बैठें। अँगूठे अलग हो जाएँ तो प्रायः ध्यान भी भटक गया होता है; दोनों को धीरे से वापस लाएँ।"
+    why:
+      en: "The gesture is from later meditation practice, not from Charaka. It gives the mind a small, physical anchor for what the Yoga Sutra calls the settling of the mind's movements."
+      hi: "यह मुद्रा बाद की ध्यान परंपरा से है, चरक से नहीं। यह योगसूत्र में बताए चित्त-वृत्तियों के निरोध के लिए मन को एक छोटा, शारीरिक आधार देती है।"
+    sources: [YS-1.2]
+    status: draft
+
+  - id: MUD-ANJALI
+    category: mudra
+    title: { en: "Anjali mudra with one kind intention", hi: "एक शुभ संकल्प के साथ अंजलि मुद्रा" }
+    text:
+      en: "Before your first meal or the start of work, join your palms at your chest for three breaths and name one person you will be kind or generous to today."
+      hi: "पहले भोजन या काम शुरू करने से पहले, तीन श्वास तक हथेलियाँ छाती के सामने जोड़ें और मन में एक व्यक्ति का नाम लें जिसके प्रति आज आप दयालु या उदार रहेंगे।"
+    why:
+      en: "Charaka's code of good conduct asks for friendliness, compassion and serenity. Joining the palms is a later, widely used cue for that moment; the gesture itself is not from Charaka."
+      hi: "चरक के सद्वृत्त में मैत्री, करुणा और प्रशम का पालन करने को कहा गया है। हथेलियाँ जोड़ना उस क्षण के लिए बाद की, व्यापक रूप से प्रचलित परंपरा है; यह मुद्रा स्वयं चरक से नहीं है।"
+    sources: [CS-SU-8.29]
+    status: draft
+
+  # ── Achara: conduct ──
+  - id: ACH-PAUSE
+    category: achara
+    title: { en: "The three-breath pause", hi: "तीन श्वास का विराम" }
+    text:
+      en: "When anger or irritation rises, take three slow breaths before you reply or type. If it can wait, reply later."
+      hi: "जब क्रोध या चिड़चिड़ाहट उठे, तो जवाब देने या लिखने से पहले तीन धीमी श्वास लें। यदि बात रुक सकती है, तो बाद में उत्तर दें।"
+    why:
+      en: "Charaka lists anger among the urges a wise person should hold back."
+      hi: "चरक क्रोध को उन वेगों में गिनते हैं जिन्हें बुद्धिमान व्यक्ति को रोकना चाहिए।"
+    sources: [CS-SU-7.27, CS-SU-11.54]
+    status: draft
+
+  - id: ACH-TRUTH
+    category: achara
+    title: { en: "True and kind words", hi: "सत्य और मधुर वाणी" }
+    text:
+      en: "For one week, notice small exaggerations or white lies and choose a true and kind sentence instead."
+      hi: "एक सप्ताह तक छोटी अतिशयोक्तियों या झूठ पर ध्यान दें और उनकी जगह सच्चा व मधुर वाक्य चुनें।"
+    why:
+      en: "Truthfulness and gentle speech are the first marks of Achara Rasayana, the rejuvenating conduct."
+      hi: "सत्य और मधुर वाणी आचार रसायन के प्रथम लक्षण हैं।"
+    sources: [CS-CHI-1.4.30]
+    status: draft
+
+  - id: ACH-SHARE
+    category: achara
+    title: { en: "One act of giving", hi: "दान का एक कार्य" }
+    text:
+      en: "Do one small thing for someone each day with no expectation: share food, help a classmate or colleague, or call someone lonely."
+      hi: "प्रतिदिन बिना किसी अपेक्षा के किसी के लिए एक छोटा काम करें: भोजन बाँटें, किसी सहपाठी या सहकर्मी की मदद करें, या किसी अकेले व्यक्ति को फ़ोन करें।"
+    why:
+      en: "Charity and compassion are part of Achara Rasayana."
+      hi: "दान और करुणा आचार रसायन का अंग हैं।"
+    sources: [CS-CHI-1.4.30]
+    status: draft
+
+  - id: ACH-GLAD
+    category: achara
+    title: { en: "Celebrate someone else", hi: "दूसरों की खुशी मनाएँ" }
+    text:
+      en: "When someone's success stings, send them a genuine word of congratulations. Notice how the sting changes."
+      hi: "जब किसी की सफलता चुभे, उन्हें सच्चे मन से बधाई भेजें। देखें कि वह चुभन कैसे बदलती है।"
+    why:
+      en: "Envy (īrṣyā) is among the mental urges Charaka asks us to restrain."
+      hi: "ईर्ष्या उन मानसिक वेगों में है जिन्हें चरक रोकने को कहते हैं।"
+    sources: [CS-SU-7.27]
+    status: draft
+
+  - id: ACH-PROMISE
+    category: achara
+    title: { en: "Keep one small promise", hi: "एक छोटा संकल्प निभाएँ" }
+    text:
+      en: "Each morning, choose one small, specific task and finish it before evening. Small kept promises build Dhriti."
+      hi: "हर सुबह एक छोटा, स्पष्ट काम चुनें और शाम से पहले पूरा करें। छोटे निभाए गए संकल्प धृति बढ़ाते हैं।"
+    why:
+      en: "Steadiness (dhairya) and memory (smṛti) are named as the remedies for the mind's imbalances."
+      hi: "मन के दोषों की औषधि के रूप में धैर्य और स्मृति का उल्लेख है।"
+    sources: [CS-SU-1.58]
+    status: draft
+
+  - id: ACH-COMPANY
+    category: achara
+    title: { en: "Time with wise people", hi: "ज्ञानी जनों का संग" }
+    text:
+      en: "Spend time each week with someone calm and wise (a mentor, teacher or elder) and ask them something you're working on."
+      hi: "हर सप्ताह किसी शांत और ज्ञानी व्यक्ति (गुरु, शिक्षक या बुज़ुर्ग) के साथ समय बिताएँ और अपनी किसी उलझन पर उनसे पूछें।"
+    why:
+      en: "Serving and keeping company with the elderly and wise is part of Achara Rasayana."
+      hi: "वृद्ध और ज्ञानी जनों की सेवा और संगति आचार रसायन का अंग है।"
+    sources: [CS-CHI-1.4.30]
+    status: draft
+
+  # ── Sattva: cultivating clarity ──
+  - id: SAT-REFLECT
+    category: sattva
+    title: { en: "Three-line evening reflection", hi: "शाम का तीन पंक्ति चिंतन" }
+    text:
+      en: "Before bed, write three lines: one thing that went well, one moment you reacted, and what you'd do differently."
+      hi: "सोने से पहले तीन पंक्तियाँ लिखें: एक अच्छी बात, एक पल जब आपने प्रतिक्रिया की, और अगली बार आप क्या अलग करेंगे।"
+    why:
+      en: "Sattvāvajaya, mastery of the mind, means steering it away from what harms it."
+      hi: "सत्त्वावजय, अर्थात मन पर विजय, का अर्थ है उसे अहितकर विषयों से हटाना।"
+    sources: [CS-SU-11.54]
+    status: draft
+
+  - id: SAT-STUDY
+    category: sattva
+    title: { en: "Ten minutes of uplifting reading", hi: "दस मिनट प्रेरक पठन" }
+    text:
+      en: "Read something that steadies you for 10 minutes a day, such as philosophy, a classic or a biography, instead of the first scroll."
+      hi: "प्रतिदिन 10 मिनट कुछ ऐसा पढ़ें जो मन को स्थिर करे, जैसे दर्शन, कोई क्लासिक या जीवनी, पहली स्क्रॉलिंग के बजाय।"
+    why:
+      en: "Knowledge and understanding (jñāna, vijñāna) are the first remedies named for the mind."
+      hi: "मन के लिए प्रथम औषधि के रूप में ज्ञान और विज्ञान का उल्लेख है।"
+    sources: [CS-SU-1.58]
+    status: draft
+
+  - id: SAT-STRENGTH
+    category: sattva
+    title: { en: "Grow your inner strength", hi: "मनोबल बढ़ाएँ" }
+    text:
+      en: "Each week, do one slightly uncomfortable thing you've been avoiding, like a hard conversation or a new skill, and notice that you handled it."
+      hi: "हर सप्ताह एक ऐसा थोड़ा असहज काम करें जिससे आप बचते रहे हैं, जैसे कठिन बातचीत या नया कौशल, और देखें कि आपने उसे संभाल लिया।"
+    why:
+      en: "Charaka describes strength of mind (sattva bala) as what lets a person bear difficulty."
+      hi: "चरक मनोबल (सत्त्व बल) को वह शक्ति बताते हैं जिससे व्यक्ति कठिनाई सह पाता है।"
+    sources: [CS-VI-8.119]
+    status: draft
+
+rules:
+  - id: R-BASE
+    when: {}
+    recommend: [AHA-REGULAR, AHA-MINDFUL, VIH-SLEEP, YOG-BREATH, MUD-JNANA, ACH-TRUTH, SAT-REFLECT]
+    priority: 1
+  - id: R-SATTVA
+    when: { guna_dominant: [sattva] }
+    recommend: [SAT-STUDY, ACH-SHARE, YOG-MEDITATE, MUD-ANJALI, ACH-COMPANY, AHA-SATTVIC]
+    priority: 2
+  - id: R-RAJAS
+    when: { guna_dominant: [rajas] }
+    recommend: [AHA-LESS-SHARP, YOG-BHRAMARI, MUD-DHYANA, ACH-PAUSE, YOG-MEDITATE, AHA-SATTVIC]
+    priority: 3
+  - id: R-TAMAS
+    when: { guna_dominant: [tamas] }
+    recommend: [AHA-LESS-STALE, VIH-MORNING, VIH-MOVE, YOG-SURYA, YOG-BHASTRIKA, MUD-JNANA, ACH-PROMISE]
+    priority: 3
+  - id: R-REACTIVE
+    when: { facet_high: [reactivity] }
+    recommend: [ACH-PAUSE, YOG-BHRAMARI]
+    priority: 5
+  - id: R-STATUS
+    when: { facet_high: [dominance] }
+    recommend: [ACH-GLAD, ACH-SHARE, MUD-ANJALI]
+    priority: 4
+  - id: R-CRAVING
+    when: { facet_high: [indulgence] }
+    recommend: [AHA-MEASURE, VIH-SCREEN]
+    priority: 5
+  - id: R-RESTLESS
+    when: { facet_high: [instability] }
+    recommend: [YOG-MEDITATE, MUD-DHYANA, ACH-PROMISE]
+    priority: 4
+  - id: R-WORRY
+    when: { facet_high: [fearfulness] }
+    recommend: [YOG-BREATH, YOG-REST, SAT-STRENGTH]
+    priority: 5
+  - id: R-INERT
+    when: { facet_high: [inertia] }
+    recommend: [VIH-MOVE, VIH-MORNING, YOG-SURYA]
+    priority: 5
+  - id: R-UNSTEADY
+    when: { facet_low: [steadiness] }
+    recommend: [ACH-PROMISE, SAT-STRENGTH]
+    priority: 4
+  - id: R-LOW-RESTRAINT
+    when: { facet_low: [restraint] }
+    recommend: [VIH-SCREEN, AHA-MEASURE]
+    priority: 4

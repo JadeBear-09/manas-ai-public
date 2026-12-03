@@ -1,0 +1,194 @@
+# The sixteen satva (Manas Prakriti) types of Charaka Samhita, Sharira Sthana 4.36–40.
+#
+# `summary` is a plain-language paraphrase of the classical description, written for this
+# prototype. The classical text itself lives in content/corpus/ and is linked by `classical_ref`.
+#
+# `profile` is the expected level (0..1) of each facet for a person of this type. It is an
+# OPERATIONAL draft by the project, derived from the classical traits listed in `traits`.
+# Only salient facets are given; unlisted facets do not count towards the match.
+# Rajasa and Tamasa labels are described without judgement: they are tendencies to work with,
+# not verdicts on a person.
+
+version: "0.1.0"
+status: draft
+reviewed_by: null
+
+types:
+  # ───────────── Sattvika (7) ─────────────
+  - id: brahma
+    guna: sattva
+    name: { en: Brahma, hi: ब्राह्म, sa: ब्राह्म, iast: brāhma }
+    classical_ref: CS-SHA-4.37.1
+    traits: [purity, truthfulness, self-control, sharing, knowledge and wisdom, memory, free from desire anger greed pride and envy, equal to all beings]
+    profile: { clarity: 0.9, memory: 0.85, restraint: 0.9, integrity: 0.95, compassion: 0.95, reactivity: 0.1, dominance: 0.1, indulgence: 0.15 }
+    summary:
+      en: "Calm, truthful and self-controlled. Learns deeply, remembers well, shares freely and treats everyone as equal. Rarely driven by anger, greed or envy."
+      hi: "शांत, सत्यनिष्ठ और संयमी। गहराई से सीखते हैं, अच्छी तरह याद रखते हैं, खुले मन से बाँटते हैं और सबको समान मानते हैं। क्रोध, लोभ या ईर्ष्या से कम प्रभावित।"
+    status: draft
+
+  - id: arsha
+    guna: sattva
+    name: { en: Arsha, hi: आर्ष, sa: आर्ष, iast: ārṣa }
+    classical_ref: CS-SHA-4.37.2
+    traits: [devoted to study and sacred practice, keeps vows, hospitable, free from pride and ego, intelligent, articulate, strong memory]
+    profile: { clarity: 0.9, memory: 0.9, discipline: 0.9, integrity: 0.85, steadiness: 0.8, dominance: 0.15, reactivity: 0.15 }
+    summary:
+      en: "A dedicated learner who keeps commitments. Disciplined in study and practice, articulate, humble and with a strong memory."
+      hi: "समर्पित विद्यार्थी जो अपने संकल्प निभाते हैं। अध्ययन और साधना में अनुशासित, स्पष्ट वक्ता, विनम्र और तीव्र स्मरण शक्ति वाले।"
+    status: draft
+
+  - id: aindra
+    guna: sattva
+    name: { en: Aindra, hi: ऐन्द्र, sa: ऐन्द्र, iast: aindra }
+    classical_ref: CS-SHA-4.37.3
+    traits: [authority and leadership, commanding speech, brave, energetic, far-sighted, follows dharma artha and kama in balance]
+    profile: { courage: 0.9, dominance: 0.7, clarity: 0.8, integrity: 0.75, steadiness: 0.8, enjoyment: 0.6, inertia: 0.1 }
+    summary:
+      en: "A natural leader: brave, energetic and far-sighted, with a voice people listen to. Balances duty, ambition and enjoyment."
+      hi: "स्वाभाविक नेता: साहसी, ऊर्जावान और दूरदर्शी, जिनकी बात लोग सुनते हैं। कर्तव्य, महत्वाकांक्षा और आनंद में संतुलन रखते हैं।"
+    status: draft
+
+  - id: yamya
+    guna: sattva
+    name: { en: Yamya, hi: याम्य, sa: याम्य, iast: yāmya }
+    classical_ref: CS-SHA-4.37.4
+    traits: [observes propriety, acts at the right time, cannot be shaken, takes initiative, good memory, free from attachment envy hatred and delusion]
+    profile: { discipline: 0.95, steadiness: 0.85, memory: 0.75, courage: 0.7, reactivity: 0.15, instability: 0.1 }
+    summary:
+      en: "Principled and punctual. Does the right thing at the right time, is hard to shake, and acts without attachment or grudges."
+      hi: "सिद्धांतवादी और समय के पाबंद। सही समय पर सही काम करते हैं, आसानी से विचलित नहीं होते और राग-द्वेष के बिना कर्म करते हैं।"
+    status: draft
+
+  - id: varuna
+    guna: sattva
+    name: { en: Varuna, hi: वारुण, sa: वारुण, iast: vāruṇa }
+    classical_ref: CS-SHA-4.37.5
+    traits: [brave, patient, pure, dislikes impurity, fond of water and its pleasures, avoids mean acts, anger and pleasure only where fitting]
+    profile: { courage: 0.85, steadiness: 0.8, integrity: 0.9, reactivity: 0.4, aesthetic: 0.5, enjoyment: 0.5 }
+    summary:
+      en: "Brave, patient and clean in body and conduct. Avoids anything petty; shows anger or delight only when the moment truly calls for it."
+      hi: "साहसी, धैर्यवान और शरीर व आचरण से शुद्ध। ओछे कामों से दूर रहते हैं; क्रोध या प्रसन्नता केवल उचित अवसर पर दिखाते हैं।"
+    status: draft
+
+  - id: kaubera
+    guna: sattva
+    name: { en: Kaubera, hi: कौबेर, sa: कौबेर, iast: kaubera }
+    classical_ref: CS-SHA-4.37.6
+    traits: [status honour and comforts, many companions, pursues dharma artha and kama, clean, enjoys leisure, anger and favour are visible]
+    profile: { enjoyment: 0.9, dominance: 0.6, integrity: 0.7, discipline: 0.6, reactivity: 0.45, compassion: 0.6 }
+    summary:
+      en: "Enjoys comfort, good company and a well-earned status. Clean and organised, generous with friends, and open about likes and dislikes."
+      hi: "आराम, अच्छी संगति और मेहनत से कमाई प्रतिष्ठा का आनंद लेते हैं। स्वच्छ और व्यवस्थित, मित्रों के प्रति उदार, और पसंद-नापसंद खुलकर व्यक्त करते हैं।"
+    status: draft
+
+  - id: gandharva
+    guna: sattva
+    name: { en: Gandharva, hi: गान्धर्व, sa: गान्धर्व, iast: gāndharva }
+    classical_ref: CS-SHA-4.37.7
+    traits: [fond of dance song and music, enjoys praise, skilled in poetry stories and history, fond of fragrance and adornment, playful, free from envy]
+    profile: { aesthetic: 0.95, enjoyment: 0.8, compassion: 0.7, dominance: 0.3, reactivity: 0.25 }
+    summary:
+      en: "Artistic and joyful: loves music, dance, stories and beautiful things. Playful and appreciative, and free of envy."
+      hi: "कलात्मक और आनंदमय: संगीत, नृत्य, कहानियाँ और सुंदर चीज़ें प्रिय हैं। चंचल-प्रसन्न और ईर्ष्या से मुक्त।"
+    status: draft
+
+  # ───────────── Rajasa (6) ─────────────
+  - id: asura
+    guna: rajas
+    name: { en: Asura, hi: आसुर, sa: आसुर, iast: āsura }
+    classical_ref: CS-SHA-4.38.1
+    traits: [brave, fierce, envious, seeks power, cunning, intimidating, unsparing, self-praising]
+    profile: { courage: 0.85, dominance: 0.95, reactivity: 0.8, compassion: 0.15, integrity: 0.3 }
+    summary:
+      en: "Bold and power-driven, with a strong need to win and be seen. Energy can turn into harshness or rivalry when unchecked."
+      hi: "साहसी और शक्ति-प्रिय, जीतने और दिखने की तीव्र चाह। अनियंत्रित होने पर यह ऊर्जा कठोरता या प्रतिद्वंद्विता बन सकती है।"
+    status: draft
+
+  - id: rakshasa
+    guna: rajas
+    name: { en: Rakshasa, hi: राक्षस, sa: राक्षस, iast: rākṣasa }
+    classical_ref: CS-SHA-4.38.2
+    traits: [intolerant, constant anger, hits at weak points, harsh, fond of heavy food and meat, much sleep and lethargy, envious]
+    profile: { reactivity: 0.95, compassion: 0.1, indulgence: 0.8, inertia: 0.55, restraint: 0.2 }
+    summary:
+      en: "Intense and easily provoked; holds anger for long. Tends towards heavy eating and too much sleep. Working on patience brings real change."
+      hi: "तीव्र स्वभाव, जल्दी भड़कते हैं और देर तक गुस्सा रखते हैं। भारी भोजन और अधिक नींद की ओर झुकाव। धैर्य पर काम करने से वास्तविक बदलाव आता है।"
+    status: draft
+
+  - id: paishacha
+    guna: rajas
+    name: { en: Paishacha, hi: पैशाच, sa: पैशाच, iast: paiśāca }
+    classical_ref: CS-SHA-4.38.3
+    traits: [gluttonous, strong sensual desire, careless about cleanliness, fearful, frightens others, irregular food and habits]
+    profile: { indulgence: 0.85, restraint: 0.1, integrity: 0.25, fearfulness: 0.7, discipline: 0.15, reactivity: 0.55 }
+    summary:
+      en: "Strong cravings and an irregular routine, with an undercurrent of fear. Structure and clean habits help the most."
+      hi: "तीव्र लालसाएँ और अनियमित दिनचर्या, साथ में भीतर छिपा भय। नियमितता और स्वच्छ आदतें सबसे अधिक मदद करती हैं।"
+    status: draft
+
+  - id: sarpa
+    guna: rajas
+    name: { en: Sarpa, hi: सार्प, sa: सार्प, iast: sārpa }
+    classical_ref: CS-SHA-4.38.4
+    traits: [brave when angry, timid otherwise, sharp, over-exerting, fearful in manner, absorbed in food and pleasure]
+    profile: { reactivity: 0.8, fearfulness: 0.75, instability: 0.6, courage: 0.5, indulgence: 0.6 }
+    summary:
+      en: "Quiet and cautious until provoked, then sharp and fierce. Swings between fear and anger; steady breathing and routine calm the swing."
+      hi: "भड़काए जाने तक शांत और सतर्क, फिर तीखे और उग्र। भय और क्रोध के बीच झूलते हैं; नियमित श्वास और दिनचर्या इस झूलन को शांत करते हैं।"
+    status: draft
+
+  - id: praita
+    guna: rajas
+    name: { en: Praita, hi: प्रैत, sa: प्रैत, iast: praita }
+    classical_ref: CS-SHA-4.38.5
+    traits: [constant craving for food, unpleasant in conduct and habits, envious, acts without discrimination, very greedy, inactive]
+    profile: { indulgence: 0.95, inertia: 0.55, compassion: 0.15, clarity: 0.3, dominance: 0.65 }
+    summary:
+      en: "Constant hunger, for food and for more, with little drive to act. Mindful eating and small daily goals build momentum."
+      hi: "भोजन और अधिक पाने की निरंतर भूख, पर कर्म की प्रेरणा कम। सचेत भोजन और छोटे दैनिक लक्ष्य गति लाते हैं।"
+    status: draft
+
+  - id: shakuna
+    guna: rajas
+    name: { en: Shakuna, hi: शाकुन, sa: शाकुन, iast: śākuna }
+    classical_ref: CS-SHA-4.38.6
+    traits: [attached to pleasure, eats a lot, restless, impatient, does not hoard, flits between things]
+    profile: { instability: 0.9, indulgence: 0.75, restraint: 0.2, enjoyment: 0.6, steadiness: 0.15 }
+    summary:
+      en: "Restless and pleasure-seeking, always on to the next thing. Light-hearted, but finds it hard to settle; focus practices help."
+      hi: "चंचल और सुख-प्रिय, हमेशा अगली चीज़ की ओर। हल्के-फुल्के स्वभाव के, पर टिकना कठिन; एकाग्रता के अभ्यास सहायक हैं।"
+    status: draft
+
+  # ───────────── Tamasa (3) ─────────────
+  - id: pashava
+    guna: tamas
+    name: { en: Pashava, hi: पाशव, sa: पाशव, iast: pāśava }
+    classical_ref: CS-SHA-4.39.1
+    traits: [resists guidance, slow understanding, careless conduct and diet, much sensual indulgence and sleep]
+    profile: { clarity: 0.15, indulgence: 0.85, inertia: 0.8, restraint: 0.2, discipline: 0.15 }
+    summary:
+      en: "Prefers comfort and sleep to effort, and resists being told what to do. A gentle, regular routine is the first step up."
+      hi: "प्रयास से अधिक आराम और नींद पसंद, और निर्देश मानने में अनिच्छा। सरल और नियमित दिनचर्या पहला कदम है।"
+    status: draft
+
+  - id: matsya
+    guna: tamas
+    name: { en: Matsya, hi: मात्स्य, sa: मात्स्य, iast: mātsya }
+    classical_ref: CS-SHA-4.39.2
+    traits: [timid, unwise, greedy for food, unsteady, moved by desire and anger, keeps moving, fond of water]
+    profile: { fearfulness: 0.85, clarity: 0.2, instability: 0.8, indulgence: 0.7, steadiness: 0.15 }
+    summary:
+      en: "Easily anxious and easily swayed, drifting with moods and cravings. Grounding practices and small commitments bring stability."
+      hi: "जल्दी घबराने और बहकने वाले, भावनाओं और लालसाओं के साथ बहते हैं। स्थिर करने वाले अभ्यास और छोटे संकल्प स्थिरता लाते हैं।"
+    status: draft
+
+  - id: vanaspatya
+    guna: tamas
+    name: { en: Vanaspatya, hi: वानस्पत्य, sa: वानस्पत्य, iast: vānaspatya }
+    classical_ref: CS-SHA-4.39.3
+    traits: [inactive, absorbed in eating, lacks the faculties of understanding, memory and effort]
+    profile: { inertia: 0.95, clarity: 0.1, memory: 0.15, indulgence: 0.7, courage: 0.1 }
+    summary:
+      en: "Very settled and slow to move, with little pull towards learning or effort. Gentle activation (movement, light meals, morning light) helps."
+      hi: "अत्यंत स्थिर और धीमे, सीखने या प्रयास की ओर कम झुकाव। सौम्य सक्रियता (व्यायाम, हल्का भोजन, सुबह की धूप) सहायक है।"
+    status: draft

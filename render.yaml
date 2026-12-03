@@ -1,0 +1,43 @@
+# Render Blueprint for the MANAS-AI API (free plan). Steps: README, Deployment.
+# Secrets are `sync: false`, so Render asks for them on the first deploy and they never live in git.
+services:
+  - type: web
+    name: manas-ai-api
+    runtime: docker
+    plan: free
+    region: singapore          # closest Render region to users in India
+    branch: main
+    dockerfilePath: ./api/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health   # local only: it never calls the model
+    autoDeploy: true
+    envVars:
+      # Free Neon Postgres (no expiry). Render's own free Postgres is deleted after 30 days, and SQLite on a
+      # free instance is wiped whenever it sleeps, so result links would stop working.
+      - key: MANAS_DATABASE_URL
+        sync: false
+      # The Vercel URL as a JSON list, e.g. ["https://<your-app>.vercel.app"]
+      - key: MANAS_CORS_ORIGINS
+        sync: false
+      # "openai" for the Modal AyurParam endpoint, or "template" for no model.
+      - key: MANAS_LLM_PROVIDER
+        value: openai
+      - key: MANAS_LLM_BASE_URL
+        sync: false
+      - key: MANAS_LLM_API_KEY
+        sync: false
+      # Vercel's proxy stops waiting after 120 s. Give up on the model sooner, so a cold GPU falls back to
+      # the verse-based template instead of the user getting a 504.
+      - key: MANAS_LLM_TIMEOUT_SECONDS
+        value: "100"
+      # Hide the interactive API docs (/docs, /redoc, /openapi.json) on the public deployment.
+      - key: MANAS_API_DOCS
+        value: "false"
+      # At most this many model calls per UTC day; after that, answers come from the passage template.
+      - key: MANAS_LLM_DAILY_CALL_LIMIT
+        value: "400"
+      # Shared secret with Vercel's API_PROXY_SECRET. Once set, the API answers only requests that came
+      # through the web app, which also reports each visitor's real IP for the per-visitor limits.
+      # Set it on Vercel and redeploy the web app FIRST; setting it here first refuses every request (403).
+      - key: MANAS_PROXY_SECRET
+        sync: false

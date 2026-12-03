@@ -1,0 +1,60 @@
+# Assessment dimensions. Everything the engine scores is declared here; code has no list of its own.
+#
+# gunas   – the three Mahagunas of Manas (CS Sha 4.36).
+# domains – the eight assessment domains from proposal §6; used to group questions and show sections.
+# facets  – finer trait dimensions used to tell the sixteen satva types apart (CS Sha 4.37–40).
+#           Facets are OPERATIONAL interpretations written for this prototype, not classical terms
+#           unless the `classical_term` field says so.
+
+status: draft
+reviewed_by: null
+
+gunas:
+  - id: sattva
+    name: { en: Sattva, hi: सत्त्व, sa: सत्त्व }
+    gist: { en: "Clarity, balance and self-regulation", hi: "स्पष्टता, संतुलन और आत्म-नियंत्रण" }
+  - id: rajas
+    name: { en: Rajas, hi: रजस्, sa: रजस् }
+    gist: { en: "Activity, drive and emotional intensity", hi: "सक्रियता, महत्वाकांक्षा और भावनात्मक तीव्रता" }
+  - id: tamas
+    name: { en: Tamas, hi: तमस्, sa: तमस् }
+    gist: { en: "Heaviness, rest and inertia", hi: "भारीपन, विश्राम और जड़ता" }
+
+domains:
+  - id: buddhi
+    name: { en: "Understanding", hi: "बुद्धि" }
+    classical_term: buddhi
+  - id: smriti
+    name: { en: "Memory", hi: "स्मृति" }
+    classical_term: smṛti
+  - id: dhriti
+    name: { en: "Steadiness", hi: "धृति" }
+    classical_term: dhṛti
+  - id: emotion
+    name: { en: "Emotions", hi: "भावनाएँ" }
+  - id: behaviour
+    name: { en: "With others", hi: "दूसरों के साथ" }
+  - id: motivation
+    name: { en: "Drive", hi: "प्रेरणा" }
+  - id: self_control
+    name: { en: "Self-control", hi: "आत्म-संयम" }
+  - id: lifestyle
+    name: { en: "Daily life", hi: "दिनचर्या" }
+
+facets:
+  - { id: clarity,     name: { en: "Clarity of thought",     hi: "विचारों की स्पष्टता" } }
+  - { id: memory,      name: { en: "Memory",                 hi: "स्मरण शक्ति" } }
+  - { id: steadiness,  name: { en: "Steadiness",             hi: "स्थिरता" } }
+  - { id: restraint,   name: { en: "Restraint",              hi: "संयम" } }
+  - { id: integrity,   name: { en: "Honesty and purity",     hi: "सत्यनिष्ठा और शुचिता" } }
+  - { id: compassion,  name: { en: "Kindness and sharing",   hi: "करुणा और बाँटना" } }
+  - { id: discipline,  name: { en: "Routine and duty",       hi: "नियम और कर्तव्य" } }
+  - { id: courage,     name: { en: "Courage and initiative", hi: "साहस और पहल" } }
+  - { id: aesthetic,   name: { en: "Love of art and music",  hi: "कला और संगीत प्रेम" } }
+  - { id: enjoyment,   name: { en: "Enjoyment of comfort",   hi: "सुख-सुविधा का आनंद" } }
+  - { id: dominance,   name: { en: "Need for status",        hi: "प्रतिष्ठा की चाह" } }
+  - { id: reactivity,  name: { en: "Quick anger",            hi: "जल्दी क्रोध" } }
+  - { id: fearfulness, name: { en: "Worry and timidity",     hi: "चिंता और भय" } }
+  - { id: instability, name: { en: "Restlessness",           hi: "चंचलता" } }
+  - { id: indulgence,  name: { en: "Craving food and sleep", hi: "भोजन और नींद की लालसा" } }
+  - { id: inertia,     name: { en: "Inertia",                hi: "आलस्य" } }

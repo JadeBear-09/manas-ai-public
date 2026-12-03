@@ -1,0 +1,33 @@
+# Full stack: Postgres + API + web. The model runs separately (see deploy/modal).
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: manas
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-manas-dev-only}
+      POSTGRES_DB: manas
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U manas"]
+      interval: 5s
+      retries: 10
+
+  api:
+    build: { context: ., dockerfile: api/Dockerfile }
+    environment:
+      MANAS_DATABASE_URL: postgresql+psycopg://manas:${POSTGRES_PASSWORD:-manas-dev-only}@db:5432/manas
+      MANAS_CORS_ORIGINS: '["http://localhost:3000"]'
+      MANAS_LLM_PROVIDER: ${MANAS_LLM_PROVIDER:-template}
+      MANAS_LLM_BASE_URL: ${MANAS_LLM_BASE_URL:-}
+      MANAS_LLM_API_KEY: ${MANAS_LLM_API_KEY:-}
+    depends_on:
+      db: { condition: service_healthy }
+    ports: ["8000:8000"]
+
+  web:
+    build: { context: web, args: { API_URL: "http://api:8000" } }
+    depends_on: [api]
+    ports: ["3000:3000"]
+
+volumes:
+  pgdata:

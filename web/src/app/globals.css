@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+/* Dark mode follows a `dark` class on <html>, set before paint by the script in layout.tsx. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Design tokens. This is the single place colours, type and motion are defined;
+ * components only use the semantic names below (bg-surface, text-muted, …).
+ */
+:root {
+  --bg: #f5eee1;
+  --surface: #fffbf3;
+  --surface-2: #efe6d6;
+  --ink: #1f2a2e;
+  --muted: #5b676a;
+  --line: #e4ddd1;
+  --primary: #4f7360;
+  --primary-ink: #ffffff;
+  --primary-soft: #e2ebe4;
+  --accent: #b97a2f;
+  --sattva: #5f9079;
+  --rajas: #c2703f;
+  --tamas: #56628a;
+  --danger: #a4473a;
+  /* Chakra glyphs, root (1) to crown (7). Decorative strokes and fills only, never text. */
+  --chakra-1: #b8473d;
+  --chakra-2: #c97432;
+  --chakra-3: #c49a1f;
+  --chakra-4: #5b8d4c;
+  --chakra-5: #3b7cab;
+  --chakra-6: #4f57a3;
+  --chakra-7: #94509a;
+  /* Aged-paper wash for light mode: a warm glow at the top and a soft edge, no image file. */
+  --paper: radial-gradient(120% 80% at 50% 0%, #fbf6ea 0%, transparent 60%),
+    radial-gradient(140% 120% at 50% 50%, transparent 55%, #e9dcc4 130%);
+}
+
+.dark {
+  --bg: #0e1320;
+  --surface: #151b2a;
+  --surface-2: #1b2234;
+  --ink: #ebe7df;
+  --muted: #a0a8b6;
+  --line: #273046;
+  --primary: #8fbaa2;
+  --primary-ink: #0e1320;
+  --primary-soft: #1d2b2b;
+  --accent: #e2aa5c;
+  --sattva: #8fbaa2;
+  --rajas: #e39b6d;
+  --tamas: #98a5d0;
+  --danger: #e38b7d;
+  --chakra-1: #e27b70;
+  --chakra-2: #eaa064;
+  --chakra-3: #e6c65a;
+  --chakra-4: #93c07f;
+  --chakra-5: #7fb3dc;
+  --chakra-6: #949be0;
+  --chakra-7: #c88ad0;
+  --paper: radial-gradient(120% 70% at 50% 0%, #182036 0%, transparent 65%);
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-primary: var(--primary);
+  --color-primary-ink: var(--primary-ink);
+  --color-primary-soft: var(--primary-soft);
+  --color-accent: var(--accent);
+  --color-sattva: var(--sattva);
+  --color-rajas: var(--rajas);
+  --color-tamas: var(--tamas);
+  --color-danger: var(--danger);
+
+  --font-sans: var(--font-inter), var(--font-devanagari), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-fraunces), var(--font-devanagari), ui-serif, Georgia, serif;
+  --font-sanskrit: var(--font-sanskrit-face), var(--font-sanskrit-latin), var(--font-devanagari), serif;
+
+  --ease-calm: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background: var(--bg);
+  color: var(--ink);
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  min-height: 100dvh;
+  background: var(--paper), var(--bg);
+  background-attachment: fixed;
+}
+
+/* A faint paper grain over everything, drawn with an SVG noise filter (no image file). Light mode only. */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  opacity: 0.07;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.33 0 0 0 0 0.18 0 0 0 1 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+.dark body::before { display: none; }
+
+/* One soft, slow fade for entering content. Disabled for reduced motion. */
+@keyframes rise {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+.animate-rise { animation: rise 420ms var(--ease-calm) both; }
+
+@keyframes breathe {
+  0%, 100% { transform: scale(0.72); }
+  50% { transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}

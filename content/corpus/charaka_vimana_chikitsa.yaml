@@ -1,0 +1,161 @@
+# Classical passages. This file is the source of truth; sources and licence: content/corpus/LICENSE.
+source_note: Sanskrit (Devanagari and IAST) from the Charak Samhita New Edition digital text (carakasamhitaonline.com),
+  which follows the Jadavji Trikamji Acharya edition. Only the Sanskrit was taken. English and Hindi renderings
+  are the team's own drafts. The site's content is CC BY-NC-SA 4.0, so these passages are too
+  (see content/corpus/LICENSE).
+passages:
+- id: CS-VI-1.24
+  text_name: Charaka Samhita
+  section: Vimana Sthana
+  chapter: '1'
+  verse: '24'
+  sanskrit: तत्रेदमाहारविधिविधानमरोगाणामातुराणां चापि केषाञ्चित् काले प्रकृत्यैव हिततमं भुञ्जानानां भवति- उष्णं,
+    स्निग्धं, मात्रावत्, जीर्णे वीर्याविरुद्धम्, इष्टे देशे, इष्टसर्वोपकरणं, नातिद्रुतं, नातिविलम्बितम्, अजल्पन्,
+    अहसन्, तन्मना भुञ्जीत, आत्मानमभिसमीक्ष्य सम्यक्॥२४॥
+  transliteration: tatredamāhāravidhividhānamarogāṇāmāturāṇāṃ cāpi keṣāñcit kāle prakṛtyaiva hitatamaṃ bhuñjānānāṃ
+    bhavati- uṣṇaṃ, snigdhaṃ, mātrāvat, jīrṇe vīryāviruddham, iṣṭe deśe, iṣṭasarvopakaraṇaṃ, nātidrutaṃ, nātivilambitam,
+    ajalpan, ahasan, tanmanā bhuñjīta, ātmānamabhisamīkṣya samyak||24||
+  translation:
+    en: 'These are the rules of eating, best by their very nature for the healthy and for some who are ill, when
+      followed at the proper time: eat food that is warm, unctuous, in the right quantity, after the previous meal
+      is digested, not of opposing potencies, in a pleasant place with all the right utensils, not too fast, not
+      too slow, without talking or laughing, with the mind on the food, and with due regard for oneself.'
+    hi: 'आहार-विधि के ये नियम स्वस्थ लोगों और कुछ रोगियों के लिए भी, उचित समय पर, स्वभाव से ही सबसे हितकर हैं: भोजन
+      गर्म, स्निग्ध, उचित मात्रा में, पिछला भोजन पचने के बाद, विरुद्ध वीर्य से रहित, मनभावन स्थान पर सभी उचित उपकरणों
+      के साथ, न बहुत जल्दी, न बहुत धीरे, बिना बोले और बिना हँसे, मन लगाकर, और अपने लिए क्या उचित है यह देखकर करें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Rasa_Vimana
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - food
+  - ahara
+  - eating
+  - mindful eating
+  - digestion
+  - quantity
+  - आहार
+  - भोजन
+- id: CS-VI-8.119
+  text_name: Charaka Samhita
+  section: Vimana Sthana
+  chapter: '8'
+  verse: '119'
+  sanskrit: सत्त्वतश्चेतिसत्त्वमुच्यतेमनः। तच्छरीरस्यतन्त्रकमात्मसंयोगात्। तत्त्रिविधंबलभेदेन- प्रवरं, मध्यम्, अवरंचेति;
+    अतश्चप्रवरमध्यावरसत्त्वाःपुरुषाभवन्ति। तत्रप्रवरसत्त्वाःसत्त्वसारास्तेसारेषूपदिष्टाः, स्वल्पशरीराह्यपितेनिजागन्तुनिमित्तासुमहतीष्वपिपीडास्वव्यथा
+    दृश्यन्तेसत्त्वगुणवैशेष्यात्; मध्यसत्त्वास्त्वपरानात्मन्युपनिधाय संस्तम्भयन्त्यात्मनाऽऽत्मानंपरैर्वाऽपिसंस्तभ्यन्ते;
+    हीनसत्त्वास्तुनात्मनानापिपरैःसत्त्वबलंप्रतिशक्यन्तेउपस्तम्भयितुं, महाशरीराह्यपितेस्वल्पानामपिवेदनानामसहादृश्यन्ते,
+    सन्निहितभयशोकलोभमोहमानारौद्रभैरवद्विष्टबीभत्सविकृतसङ्कथास्वपिचपशुपुरुषमांसशोणितानिचावेक्ष्यविषादवैवर्ण्यमूर्च्छोन्मादभ्रमप्रपतनानामन्यतममाप्नुवन्त्यथवामरणमिति॥११९॥
+  transliteration: sattvataśceti sattvamucyate manaḥ| taccharīrasya tantrakamātmasaṃyogāt| tat trividhaṃ balabhedena-
+    pravaraṃ, madhyam, avaraṃ ceti; ataśca pravaramadhyāvarasattvāḥ puruṣā bhavanti| tatra pravarasattvāḥ sattvasārāste
+    sāreṣūpadiṣṭāḥ, svalpaśarīrā hyapi te nijāgantunimittāsu mahatīṣvapi pīḍāsvavyathā dṛśyante sattvaguṇavaiśeṣyāt;
+    madhyasattvāstvaparānātmanyupanidhāya saṃstambhayantyātmanā''tmānaṃ parairvā'pi saṃstabhyante; hīnasattvāstu
+    nātmanā nāpi paraiḥ sattvabalaṃ prati śakyante upastambhayituṃ, mahāśarīrā hyapi te svalpānāmapi vedanānāmasahā
+    dṛśyante, sannihitabhayaśokalobhamohamānā raudrabhairavadviṣṭabībhatsavikṛtasaṅkathāsvapi ca paśupuruṣamāṃsaśoṇitāni
+    cāvekṣya viṣādavaivarṇyamūrcchonmādabhramaprapatanānāmanyatamamāpnuvantyathavā maraṇamiti||119||
+  translation:
+    en: 'Satva is what is called the mind; it governs the body through its union with the self. By strength it is
+      of three kinds: superior (pravara), medium (madhya) and low (avara), and so people are of superior, medium
+      or low satva. Those of superior satva, even with small bodies, are seen to remain unshaken by great afflictions,
+      internal or external, owing to the excellence of satva. Those of medium satva steady themselves by looking
+      at others, or are steadied by others. Those of low satva can be steadied neither by themselves nor by others;
+      even with large bodies they cannot bear small pains, and are quickly overcome by fear, grief, greed, delusion
+      and pride. (Rendering abridged at the end.)'
+    hi: 'सत्त्व मन को कहते हैं; आत्मा के संयोग से यह शरीर का संचालन करता है। बल के भेद से यह तीन प्रकार का है: प्रवर,
+      मध्य और अवर, और इसी से मनुष्य प्रवर, मध्य या अवर सत्त्व वाले होते हैं। प्रवर सत्त्व वाले छोटे शरीर के होते
+      हुए भी सत्त्व गुण की विशेषता से बड़ी आंतरिक या बाहरी पीड़ाओं में भी अविचलित दिखते हैं। मध्य सत्त्व वाले दूसरों
+      को देखकर स्वयं को सँभालते हैं या दूसरों द्वारा सँभाले जाते हैं। अवर सत्त्व वाले न स्वयं से, न दूसरों से सँभल
+      पाते हैं; बड़े शरीर के होते हुए भी छोटी पीड़ा नहीं सह पाते, और भय, शोक, लोभ, मोह व मान से शीघ्र अभिभूत हो
+      जाते हैं। (अंतिम भाग संक्षिप्त।)'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Rogabhishagjitiya_Vimana
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - sattva bala
+  - strength of mind
+  - resilience
+  - stress
+  - fear
+  - मनोबल
+  - सत्त्व
+- id: CS-CHI-1.4.30
+  text_name: Charaka Samhita
+  section: Chikitsa Sthana
+  chapter: 1 (pada 4)
+  verse: 30–35
+  sanskrit: |-
+    सत्यवादिनमक्रोधं निवृत्तं मद्यमैथुनात्।
+    अहिंसकमनायासं प्रशान्तं प्रियवादिनम्॥३०॥
+    जपशौचपरं धीरं दाननित्यं तपस्विनम्।
+    देवगोब्राह्मणाचार्यगुरुवृद्धार्चने रतम्॥३१॥
+    आनृशंस्यपरं नित्यं नित्यं करुणवेदिनम् ।
+    समजागरणस्वप्नं नित्यं क्षीरघृताशिनम्॥३२॥
+    देशकालप्रमाणज्ञं युक्तिज्ञमनहङ्कृतम्।
+    शस्ताचारमसङ्कीर्णमध्यात्मप्रवणेन्द्रियम्॥३३॥
+    उपासितारं वृद्धानामास्तिकानां जितात्मनाम्।
+    धर्मशास्त्रपरं विद्यान्नरं नित्यरसायनम्॥३४॥
+    गुणैरेतैः समुदितैः प्रयुङ्क्ते यो रसायनम्।
+    रसायनगुणान् सर्वान् यथोक्तान् स समश्नुते॥३५॥
+    (इत्याचाररसायनम्)।
+  transliteration: |-
+    satyavādinamakrodhaṃ nivṛttaṃ madyamaithunāt|
+    ahiṃsakamanāyāsaṃ praśāntaṃ priyavādinam||30||
+    japaśaucaparaṃ dhīraṃ dānanityaṃ tapasvinam|
+    devagobrāhmaṇācāryaguruvṛddhārcane ratam||31||
+    ānṛśaṃsyaparaṃ nityaṃ nityaṃ karuṇavedinam |
+    samajāgaraṇasvapnaṃ nityaṃ kṣīraghṛtāśinam||32||
+    deśakālapramāṇajñaṃ yuktijñamanahaṅkṛtam|
+    śastācāramasaṅkīrṇamadhyātmapravaṇendriyam||33||
+    upāsitāraṃ vṛddhānāmāstikānāṃ jitātmanām|
+    dharmaśāstraparaṃ vidyānnaraṃ nityarasāyanam||34||
+    guṇairetaiḥ samuditaiḥ prayuṅkte yo rasāyanam|
+    rasāyanaguṇān sarvān yathoktān sa samaśnute||35||
+    (ityācārarasāyanam)|
+  translation:
+    en: 'One who is truthful, free from anger, abstains from alcohol and sexual excess, is non-violent, not overstrained,
+      calm and pleasant in speech; devoted to prayer and cleanliness, steady, always charitable and disciplined;
+      who honours the divine, cows, the learned, teachers, gurus and elders; who is always kind and compassionate,
+      balanced in waking and sleep, and regularly takes milk and ghee; who knows the measure of place and time,
+      knows reasoning and is free from ego; of good conduct, not confused, with senses turned inward; who serves
+      elders, the faithful and the self-controlled, and is devoted to the scriptures of dharma: know such a person
+      as enjoying constant rasāyana (rejuvenation). One who has all these qualities and also uses rasāyana gains
+      all of its benefits.'
+    hi: 'जो सत्य बोलने वाला, क्रोधरहित, मद्य और मैथुन से निवृत्त, अहिंसक, अति-श्रम न करने वाला, शांत और प्रिय बोलने
+      वाला हो; जप और शौच में तत्पर, धीर, नित्य दान करने वाला और तपस्वी हो; देव, गौ, ब्राह्मण, आचार्य, गुरु और वृद्धों
+      के सम्मान में रत हो; सदा दयालु और करुणावान, सम जागरण और निद्रा वाला, और नित्य दूध-घी लेने वाला हो; देश, काल
+      और प्रमाण को जानने वाला, युक्ति जानने वाला और अहंकाररहित हो; शुभ आचरण वाला, असंकीर्ण, और अध्यात्म की ओर उन्मुख
+      इंद्रियों वाला हो; वृद्धों, आस्तिकों और जितेन्द्रियों की उपासना करने वाला और धर्मशास्त्र में तत्पर हो: ऐसे
+      व्यक्ति को नित्य रसायन-सेवी जानें। जो इन गुणों से युक्त होकर रसायन का प्रयोग करता है, वह रसायन के सभी गुण
+      प्राप्त करता है।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Rasayana_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - achara rasayana
+  - conduct
+  - truth
+  - compassion
+  - charity
+  - elders
+  - calm
+  - sattva
+  - guna:sattva
+  - आचार रसायन
+  - सत्य
+  - करुणा
+  - दान

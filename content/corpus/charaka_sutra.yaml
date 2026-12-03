@@ -1,0 +1,359 @@
+# Classical passages. This file is the source of truth; sources and licence: content/corpus/LICENSE.
+source_note: Sanskrit (Devanagari and IAST) from the Charak Samhita New Edition digital text (carakasamhitaonline.com),
+  which follows the Jadavji Trikamji Acharya edition. Only the Sanskrit was taken. English and Hindi renderings
+  are the team's own drafts. The site's content is CC BY-NC-SA 4.0, so these passages are too
+  (see content/corpus/LICENSE).
+passages:
+- id: CS-SU-1.57
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '1'
+  verse: '57'
+  sanskrit: |-
+    वायुः पित्तं कफश्चोक्तः शारीरो दोषसङ्ग्रहः।
+    मानसः पुनरुद्दिष्टो रजश्च तम एव च॥५७॥
+  transliteration: |-
+    vāyuḥ pittaṃ kaphaścoktaḥ śārīro doṣasaṅgrahaḥ|
+    mānasaḥ punaruddiṣṭo rajaśca tama eva ca||57||
+  translation:
+    en: Vāta, pitta and kapha are the doṣas of the body; rajas and tamas are declared to be the doṣas of the mind.
+    hi: वात, पित्त और कफ शरीर के दोष कहे गए हैं; रजस् और तमस् मन के दोष बताए गए हैं।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Deerghanjiviteeya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - dosha
+  - rajas
+  - tamas
+  - guna:rajas
+  - guna:tamas
+  - मन
+  - दोष
+- id: CS-SU-1.58
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '1'
+  verse: '58'
+  sanskrit: |-
+    प्रशाम्यत्यौषधैः पूर्वो दैवयुक्तिव्यपाश्रयैः।
+    मानसो ज्ञानविज्ञानधैर्यस्मृतिसमाधिभिः॥५८॥
+  transliteration: |-
+    praśāmyatyauṣadhaiḥ pūrvo daivayuktivyapāśrayaiḥ|
+    mānaso jñānavijñānadhairyasmṛtisamādhibhiḥ||58||
+  translation:
+    en: The bodily doṣas are pacified by remedies based on faith (daiva) and on reasoning (yukti); the mental doṣas
+      by knowledge (jñāna), understanding (vijñāna), steadiness and courage (dhairya), memory (smṛti) and concentration
+      (samādhi).
+    hi: शारीरिक दोष दैवव्यपाश्रय और युक्तिव्यपाश्रय औषधियों से शांत होते हैं; और मानस दोष ज्ञान, विज्ञान, धैर्य,
+      स्मृति और समाधि से।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Deerghanjiviteeya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - remedy
+  - knowledge
+  - memory
+  - steadiness
+  - concentration
+  - meditation
+  - sattva
+  - guna:rajas
+  - guna:tamas
+  - ज्ञान
+  - धैर्य
+  - स्मृति
+- id: CS-SU-7.27
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '7'
+  verse: '27'
+  sanskrit: |-
+    लोभशोकभयक्रोधमानवेगान् विधारयेत्।
+    नैर्लज्ज्येर्ष्यातिरागाणामभिध्यायाश्च बुद्धिमान्॥२७॥
+  transliteration: |-
+    lobhaśokabhayakrodhamānavegān vidhārayet|
+    nairlajjyerṣyātirāgāṇāmabhidhyāyāśca buddhimān||27||
+  translation:
+    en: The wise person should hold back the urges of greed, grief, fear, anger and pride, as well as of shamelessness,
+      envy, excessive attachment and the coveting of what belongs to others.
+    hi: बुद्धिमान व्यक्ति लोभ, शोक, भय, क्रोध और मान के वेगों को, तथा निर्लज्जता, ईर्ष्या, अतिराग और अभिध्या (दूसरे
+      की वस्तु की लालसा) के वेगों को रोके।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - urges
+  - anger
+  - greed
+  - fear
+  - envy
+  - grief
+  - self-control
+  - क्रोध
+  - लोभ
+  - भय
+  - ईर्ष्या
+- id: CS-SU-7.31
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '7'
+  verse: '31'
+  sanskrit: |-
+    शरीरचेष्टा या चेष्टा स्थैर्यार्था बलवर्धिनी।
+    देहव्यायामसङ्ख्याता मात्रया तां समाचरेत्॥३१॥
+  transliteration: |-
+    śarīraceṣṭā yā ceṣṭā sthairyārthā balavardhinī|
+    dehavyāyāmasaṅkhyātā mātrayā tāṃ samācaret||31||
+  translation:
+    en: Bodily activity that is meant to give steadiness and to increase strength is called exercise (vyāyāma);
+      it should be practised in proper measure.
+    hi: शरीर की वह चेष्टा जो स्थिरता के लिए हो और बल बढ़ाए, व्यायाम कहलाती है; उसे उचित मात्रा में करना चाहिए।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - exercise
+  - vyayama
+  - strength
+  - movement
+  - व्यायाम
+- id: CS-SU-7.32
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '7'
+  verse: 32–33
+  sanskrit: |-
+    लाघवं कर्मसामर्थ्यं स्थैर्यं दुःखसहिष्णुता ।
+    दोषक्षयोऽग्निवृद्धिश्च व्यायामादुपजायते॥३२॥
+    श्रमः क्लमः क्षयस्तृष्णा रक्तपित्तं प्रतामकः।
+    अतिव्यायामतः कासो ज्वरश्छर्दिश्च जायते॥३३॥
+  transliteration: |-
+    lāghavaṃ karmasāmarthyaṃ sthairyaṃ duḥkhasahiṣṇutā |
+    doṣakṣayo'gnivṛddhiśca vyāyāmādupajāyate||32||
+    śramaḥ klamaḥ kṣayastṛṣṇā raktapittaṃ pratāmakaḥ|
+    ativyāyāmataḥ kāso jvaraśchardiśca jāyate||33||
+  translation:
+    en: Lightness, capacity for work, steadiness, tolerance of hardship, reduction of excess doṣas and stronger
+      digestion arise from exercise. Excessive exercise brings fatigue, exhaustion, wasting, thirst, bleeding disorders,
+      breathlessness, cough, fever and vomiting.
+    hi: व्यायाम से लाघव, कार्य-क्षमता, स्थिरता, कष्ट सहने की शक्ति, दोषों का क्षय और अग्नि की वृद्धि होती है। अति-व्यायाम
+      से श्रम, क्लान्ति, क्षय, प्यास, रक्तपित्त, प्रतमक श्वास, खाँसी, ज्वर और वमन होते हैं।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Naveganadharaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - exercise
+  - vyayama
+  - benefits
+  - excess
+  - व्यायाम
+- id: CS-SU-8.27
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '8'
+  verse: '27'
+  sanskrit: न कार्यकालमतिपातयेत्, नापरीक्षितमभिनिविशेत्, नेन्द्रियवशगः स्यात्, न चञ्चलं मनोऽनुभ्रामयेत्, न बुद्धीन्द्रियाणामतिभारमादध्यात्,
+    न चातिदीर्घसूत्री स्यात्, न क्रोधहर्षावनुविदध्यात्, न शोकमनुवसेत्, न सिद्धावुत्सेकं यच्छेन्नासिद्धौ दैन्यं,
+    प्रकृतिमभीक्ष्णं स्मरेत्, हेतुप्रभावनिश्चितः स्याद्धेत्वारम्भनित्यश्च, न कृतमित्याश्वसेत्, न वीर्यं जह्यात्,
+    नापवादमनुस्मरेत्॥२७॥
+  transliteration: na kāryakālamatipātayet, nāparīkṣitamabhiniviśet, nendriyavaśagaḥ syāt, na cañcalaṃ mano'nubhrāmayet,
+    na buddhīndriyāṇāmatibhāramādadhyāt, na cātidīrghasūtrī syāt, na krodhaharṣāvanuvidadhyāt, na śokamanuvaset,
+    na siddhāvutsekaṃ yacchennāsiddhau dainyaṃ, prakṛtimabhīkṣṇaṃ smaret, hetuprabhāvaniścitaḥ syāddhetvārambhanityaśca,
+    na kṛtamityāśvaset, na vīryaṃ jahyāt, nāpavādamanusmaret||27||
+  translation:
+    en: One should not let the time for a task pass; not commit to anything without examining it; not become a slave
+      to the senses; not let the restless mind wander; not overburden the intellect and senses; not procrastinate;
+      not give in to anger and excitement; not dwell in grief; not be elated by success or dejected by failure;
+      often recall one's own nature; be sure of causes and their effects and always act on the cause; not rest assured
+      that a thing is done; not give up effort; and not dwell on criticism.
+    hi: कार्य का समय न गँवाएँ; बिना परखे किसी काम में न लगें; इंद्रियों के वश में न हों; चंचल मन को भटकने न दें;
+      बुद्धि और इंद्रियों पर अति-भार न डालें; टालमटोल न करें; क्रोध और हर्ष के वश में न हों; शोक में न डूबे रहें;
+      सफलता में अहंकार और असफलता में दीनता न करें; अपनी प्रकृति को बार-बार स्मरण करें; कारण और उसके प्रभाव के प्रति
+      निश्चित रहें और कारण पर ही कार्य आरंभ करें; 'काम हो गया' सोचकर निश्चिंत न हों; पुरुषार्थ न छोड़ें; और निंदा
+      को याद न करते रहें।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Indriyopakramaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - sadvritta
+  - conduct
+  - senses
+  - screen
+  - procrastination
+  - anger
+  - grief
+  - effort
+  - इंद्रिय
+  - सद्वृत्त
+- id: CS-SU-8.29
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '8'
+  verse: '29'
+  sanskrit: ब्रह्मचर्यज्ञानदानमैत्रीकारुण्यहर्षोपेक्षाप्रशमपरश्च स्यादिति॥२९॥
+  transliteration: brahmacaryajñānadānamaitrīkāruṇyaharṣopekṣāpraśamaparaśca syāditi||29||
+  translation:
+    en: And one should be devoted to self-restraint (brahmacarya), knowledge, generosity, friendliness, compassion,
+      joy, equanimity and serenity.
+    hi: और व्यक्ति ब्रह्मचर्य, ज्ञान, दान, मैत्री, करुणा, हर्ष, उपेक्षा (समभाव) और प्रशम (शांति) में तत्पर रहे।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Indriyopakramaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - sadvritta
+  - conduct
+  - compassion
+  - friendliness
+  - generosity
+  - equanimity
+  - sattva
+  - करुणा
+  - मैत्री
+- id: CS-SU-11.35
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '11'
+  verse: '35'
+  sanskrit: त्रय उपस्तम्भा इति- आहारः, स्वप्नो, ब्रह्मचर्यमिति; एभिस्त्रिभिर्युक्तियुक्तैरुपस्तब्धमुपस्तम्भैः शरीरंबलवर्णोपचयोपचितमनुवर्तते
+    यावदायुःसंस्कारात् संस्कारमहितमनुपसेवमानस्य , य इहैवोपदेक्ष्यते॥३५॥
+  transliteration: traya upastambhā iti- āhāraḥ, svapno, brahmacaryamiti; ebhistribhiryuktiyuktairupastabdhamupastambhaiḥ
+    śarīraṃ balavarṇopacayopacitamanuvartate yāvadāyuḥsaṃskārāt saṃskāramahitamanupasevamānasya , ya ihaivopadekṣyate||35||
+  translation:
+    en: 'There are three supports (upastambha) of life: food, sleep and brahmacarya (regulated conduct). Supported
+      by these three, used with reason, the body is endowed with strength, complexion and growth and continues for
+      its full lifespan, provided one does not indulge in what is harmful, as will be described here.'
+    hi: 'जीवन के तीन उपस्तम्भ हैं: आहार, निद्रा और ब्रह्मचर्य। युक्तिपूर्वक सेवित इन तीनों के सहारे शरीर बल, वर्ण
+      और पुष्टि से युक्त होकर पूर्ण आयु तक चलता है, यदि व्यक्ति अहितकर आचरण से बचे, जैसा यहाँ आगे बताया जाएगा।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Tistraishaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - food
+  - sleep
+  - three pillars
+  - routine
+  - आहार
+  - निद्रा
+  - नींद
+- id: CS-SU-11.54
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '11'
+  verse: '54'
+  sanskrit: |-
+    त्रिविधमौषधमिति- दैवव्यपाश्रयं, युक्तिव्यपाश्रयं, सत्त्वावजयश्च।
+    तत्र दैवव्यपाश्रयं- मन्त्रौषधिमणिमङ्गलबल्युपहारहोमनियमप्रायश्चित्तोपवासस्वस्त्ययनप्रणिपातगमनादि, युक्तिव्यपाश्रयं- पुनराहारौषधद्रव्याणां योजना, सत्त्वावजयः- पुनरहितेभ्योऽर्थेभ्यो मनोनिग्रहः॥५४॥
+  transliteration: |-
+    trividhamauṣadhamiti- daivavyapāśrayaṃ, yuktivyapāśrayaṃ, sattvāvajayaśca|
+    tatra daivavyapāśrayaṃ-mantrauṣadhimaṇimaṅgalabalyupahārahomaniyamaprāyaścittopavāsasvastyayanapraṇipātagamanādi, yuktivyapāśrayaṃ- punarāhārauṣadhadravyāṇāṃ yojanā, sattvāvajayaḥ- punarahitebhyo'rthebhyo manonigrahaḥ||54||
+  translation:
+    en: 'Therapy is of three kinds: daivavyapāśraya (spiritual), yuktivyapāśraya (rational) and sattvāvajaya (mastery
+      of the mind). Spiritual therapy includes mantras, herbs and gems worn, auspicious rites, offerings, oblations,
+      observances, atonement, fasting, blessings, obeisance and pilgrimage. Rational therapy is the planned use
+      of diet and medicines. Sattvāvajaya is restraining the mind from harmful objects.'
+    hi: 'चिकित्सा तीन प्रकार की है: दैवव्यपाश्रय, युक्तिव्यपाश्रय और सत्त्वावजय। दैवव्यपाश्रय में मंत्र, औषधि और
+      मणि धारण, मंगल-कर्म, बलि, उपहार, होम, नियम, प्रायश्चित्त, उपवास, स्वस्तिवाचन, प्रणिपात और तीर्थ-गमन आदि आते
+      हैं। युक्तिव्यपाश्रय आहार और औषध-द्रव्यों की योजना है। सत्त्वावजय अहितकर विषयों से मन का निग्रह है।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Tistraishaniya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - sattvavajaya
+  - mind control
+  - therapy
+  - self-control
+  - anger
+  - सत्त्वावजय
+  - मन
+- id: CS-SU-21.36
+  text_name: Charaka Samhita
+  section: Sutra Sthana
+  chapter: '21'
+  verse: 36–38
+  sanskrit: |-
+    निद्रायत्तं सुखं दुःखं पुष्टिः कार्श्यं बलाबलम्।
+    वृषता क्लीबता ज्ञानमज्ञानं जीवितं न च॥३६॥
+    अकालेऽतिप्रसङ्गाच्च न च निद्रा निषेविता।
+    सुखायुषी पराकुर्यात् कालरात्रिरिवापरा॥३७॥
+    सैव युक्ता पुनर्युङ्क्ते निद्रा देहं सुखायुषा।
+    पुरुषं योगिनं सिद्ध्या सत्या बुद्धिरिवागता॥३८॥
+  transliteration: |-
+    nidrāyattaṃ sukhaṃ duḥkhaṃ puṣṭiḥ kārśyaṃ balābalam|
+    vṛṣatā klībatā jñānamajñānaṃ jīvitaṃ na ca||36||
+    akāle'tiprasaṅgācca na ca nidrā niṣevitā|
+    sukhāyuṣī parākuryāt kālarātririvāparā||37||
+    saiva yuktā punaryuṅkte nidrā dehaṃ sukhāyuṣā|
+    puruṣaṃ yoginaṃ siddhyā satyā buddhirivāgatā||38||
+  translation:
+    en: Happiness and sorrow, nourishment and emaciation, strength and weakness, virility and impotence, knowledge
+      and ignorance, life and death all depend on sleep. Sleep taken at the wrong time, in excess, or not at all
+      takes away happiness and life like another night of doom. The same sleep, taken properly, joins the body with
+      happiness and long life, as true knowledge brings success to a yogi.
+    hi: सुख और दुःख, पुष्टि और कृशता, बल और अबल, वृषता और क्लीबता, ज्ञान और अज्ञान, जीवन और मृत्यु, ये सब निद्रा
+      पर निर्भर हैं। असमय, अत्यधिक या बिल्कुल न ली गई निद्रा सुख और आयु को दूसरी कालरात्रि की भाँति हर लेती है।
+      वही निद्रा उचित रूप से लेने पर शरीर को सुख और आयु से जोड़ती है, जैसे सच्चा ज्ञान योगी को सिद्धि देता है।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Ashtauninditiya_Adhyaya
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - sleep
+  - nidra
+  - happiness
+  - routine
+  - निद्रा
+  - नींद
+  - सुख

@@ -1,0 +1,67 @@
+# Item weights w(i,k) for the scoring formula in proposal §7, Step 3:
+#
+#     G(k) = Σ_i |w(i,k)| · x'(i,k)  /  Σ_i |w(i,k)|
+#
+# where x(i) is the answer rescaled to 0..1, and x'(i,k) = x(i) if w(i,k) > 0, else 1 − x(i).
+# A NEGATIVE weight therefore means "agreeing with this item points AWAY from this dimension"
+# (reverse keying), so no item needs a separate reverse_scored flag.
+#
+# `guna` weights feed the three Guna scores; `facet` weights feed the facet profile that is
+# matched against the sixteen types. All values are prototype drafts for expert review.
+
+version: "0.2.0"
+status: draft
+reviewed_by: null
+
+items:
+  Q-BUD-01: { guna: { sattva: 1.0 },                facet: { clarity: 1.0 } }
+  Q-BUD-02: { guna: { sattva: 1.0 },                facet: { clarity: 1.0, discipline: 0.3 } }
+  Q-BUD-03: { guna: { sattva: 0.8, rajas: 0.2 },    facet: { clarity: 1.0, memory: 0.3 } }
+  Q-BUD-04: { guna: { tamas: 1.0, sattva: -0.5 },   facet: { clarity: -0.8, inertia: 0.6 } }
+  Q-BUD-05: { guna: { sattva: 1.0 },                facet: { clarity: 0.8, restraint: 0.6 } }
+
+  Q-SMR-01: { guna: { sattva: 0.8 },                facet: { memory: 1.0 } }
+  Q-SMR-02: { guna: { sattva: 0.8 },                facet: { memory: 1.0 } }
+  Q-SMR-03: { guna: { tamas: 1.0 },                 facet: { memory: -1.0, inertia: 0.4 } }
+  Q-SMR-04: { guna: { sattva: 1.0 },                facet: { memory: 0.7, clarity: 0.6 } }
+  Q-SMR-05: { guna: { rajas: 1.0 },                 facet: { reactivity: 0.6, compassion: -0.5 } }
+
+  Q-DHR-01: { guna: { sattva: 1.0 },                facet: { steadiness: 1.0, discipline: 0.4 } }
+  Q-DHR-02: { guna: { rajas: 1.0 },                 facet: { instability: 1.0, steadiness: -0.5 } }
+  Q-DHR-03: { guna: { sattva: 1.0 },                facet: { steadiness: 1.0, fearfulness: -0.5 } }
+  Q-DHR-04: { guna: { tamas: 1.0 },                 facet: { steadiness: -1.0, inertia: 0.5 } }
+  Q-DHR-05: { guna: { rajas: 1.0 },                 facet: { instability: 1.0 } }
+
+  Q-EMO-01: { guna: { rajas: 1.0 },                 facet: { reactivity: 1.0 } }
+  Q-EMO-02: { guna: { sattva: 1.0, rajas: -0.4 },   facet: { compassion: 1.0, dominance: -0.5 } }
+  Q-EMO-03: { guna: { rajas: 0.5, tamas: 0.5 },     facet: { fearfulness: 1.0 } }
+  Q-EMO-04: { guna: { rajas: 1.0 },                 facet: { instability: 0.8, reactivity: 0.6 } }
+  Q-EMO-05: { guna: { sattva: 1.0 },                facet: { reactivity: -1.0, steadiness: 0.4 } }
+  Q-EMO-06: { guna: { rajas: 1.0, sattva: -0.5 },   facet: { compassion: -0.8, dominance: 0.4 } }
+
+  Q-BEH-01: { guna: { sattva: 1.0 },                facet: { compassion: 1.0 } }
+  Q-BEH-02: { guna: { sattva: 1.0 },                facet: { integrity: 1.0 } }
+  Q-BEH-03: { guna: { rajas: 1.0 },                 facet: { dominance: 1.0, courage: 0.4 } }
+  Q-BEH-04: { guna: { rajas: 1.0, sattva: -0.5 },   facet: { reactivity: 0.8, compassion: -0.6 } }
+  Q-BEH-05: { guna: { sattva: 1.0 },                facet: { compassion: 0.8, dominance: -0.5 } }
+  Q-BEH-06: { guna: { sattva: 0.6, rajas: 0.4 },    facet: { courage: 1.0, integrity: 0.6 } }
+  Q-BEH-07: { guna: { sattva: 0.8, rajas: 0.2 },    facet: { compassion: 0.8 } }
+
+  Q-MOT-01: { guna: { rajas: 1.0, tamas: -0.5 },    facet: { courage: 1.0, inertia: -0.5 } }
+  Q-MOT-02: { guna: { rajas: 1.0 },                 facet: { dominance: 1.0 } }
+  Q-MOT-03: { guna: { tamas: 1.0 },                 facet: { inertia: 1.0, courage: -0.4 } }
+  Q-MOT-04: { guna: { sattva: 0.5, rajas: 0.5 },    facet: { aesthetic: 1.0 } }
+  Q-MOT-05: { guna: { sattva: 1.0 },                facet: { integrity: 0.8, discipline: 0.5 } }
+
+  Q-SLF-01: { guna: { sattva: 1.0 },                facet: { restraint: 1.0, indulgence: -0.5 } }
+  Q-SLF-02: { guna: { rajas: 0.6, tamas: 0.4 },     facet: { indulgence: 1.0, restraint: -0.4 } }
+  Q-SLF-03: { guna: { rajas: 1.0 },                 facet: { reactivity: 0.8, restraint: -0.6 } }
+  Q-SLF-04: { guna: { sattva: 1.0 },                facet: { restraint: 1.0, clarity: 0.4 } }
+  Q-SLF-05: { guna: { rajas: 0.6, tamas: 0.4 },     facet: { restraint: -1.0, indulgence: 0.6 } }
+
+  Q-LIF-01: { guna: { sattva: 1.0 },                facet: { discipline: 1.0 } }
+  Q-LIF-02: { guna: { tamas: 1.0 },                 facet: { indulgence: 0.8, inertia: 0.8 } }
+  Q-LIF-03: { guna: { sattva: 1.0 },                facet: { integrity: 0.6, discipline: 0.6 } }
+  Q-LIF-04: { guna: { rajas: 0.6, sattva: 0.4 },    facet: { enjoyment: 1.0 } }
+  Q-LIF-05: { guna: { sattva: 1.0 },                facet: { discipline: 1.0, steadiness: 0.3 } }
+  Q-LIF-06: { guna: { sattva: 0.8 },                facet: { discipline: 0.7, inertia: -0.8 } }

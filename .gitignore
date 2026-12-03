@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+.next/
+models/
+*.gguf
+qdrant_data/
+.DS_Store
+
+# local
+*.db

@@ -1,0 +1,20 @@
+# Licence of the classical corpus (`content/corpus/`)
+
+The passages in this folder are **not** covered by the repository's Apache-2.0 licence. They are licensed under
+**Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)**:
+<https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode>
+
+That licence comes from the sources the Sanskrit text was taken from:
+
+| Files | Sanskrit source | Source licence |
+|---|---|---|
+| `charaka_*.yaml` | Charak Samhita New Edition, <https://www.carakasamhitaonline.com> (verse text following the Jadavji Trikamji Acharya edition) | CC BY-NC-SA 4.0 ("unless otherwise noted", site footer, checked 2026-11-29) |
+| `allied_texts.yaml` | GRETIL, <https://gretil.sub.uni-goettingen.de> (IAST of the Bhagavad Gita, Yoga Sutra, Aṣṭāṅgahṛdaya) | CC BY-NC-SA 4.0 |
+| `allied_texts.yaml` | Devanagari from Sanskrit Wikisource, and the `gita/gita` dataset for the Gita | CC BY-SA (Wikisource site text) and the Unlicense |
+
+The English and Hindi renderings are the MANAS-AI team's own drafts. They are released under the same CC BY-NC-SA 4.0
+terms so that each passage carries a single licence. No copyrighted translation or commentary was used.
+
+Every passage records its own `license`, `sanskrit_source` and `edition` fields. If you reuse passages, keep those
+fields, credit the sources above and the MANAS-AI team, do not use them commercially, and share adaptations under the
+same licence.

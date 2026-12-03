@@ -1,0 +1,10 @@
+# Used when no language model is configured, or when model output fails validation.
+# Placeholders are filled by the API from the engine result and the corpus.
+explanation:
+  en: "{headline} Classically, Charaka describes this nature as: \"{passage}\" [ref:{ref}]. Your answers leaned most strongly towards {top_guna}. Every nature can grow in Sattva through steady routine, kind conduct and a calm mind. Your 7-day plan suggests where to begin."
+  hi: "{headline} आचार्य चरक इस स्वभाव का वर्णन इस प्रकार करते हैं: \"{passage}\" [ref:{ref}]। आपके उत्तरों का सबसे अधिक झुकाव {top_guna} की ओर रहा। नियमित दिनचर्या, सद्व्यवहार और शांत मन से हर स्वभाव में सत्त्व बढ़ सकता है। आपकी 7-दिन की योजना बताती है कि शुरुआत कहाँ से करें।"
+# For an unclear result no type is named (the engine never forces one), so the passage is the general
+# description of the three qualities of mind rather than any one type's verse.
+explanation_unclear:
+  en: "{headline} Charaka describes the mind through three qualities: \"{passage}\" [ref:{ref}]. Of these, your answers leaned most towards {top_guna}. Answering again at a calm, steady pace may give a clearer picture. Every nature can grow in Sattva through steady routine, kind conduct and a calm mind, and your 7-day plan suggests where to begin."
+  hi: "{headline} आचार्य चरक मन का वर्णन तीन गुणों के माध्यम से करते हैं: \"{passage}\" [ref:{ref}]। इनमें आपके उत्तरों का सबसे अधिक झुकाव {top_guna} की ओर रहा। शांत, स्थिर गति से फिर उत्तर देने पर स्पष्ट चित्र मिल सकता है। नियमित दिनचर्या, सद्व्यवहार और शांत मन से हर स्वभाव में सत्त्व बढ़ सकता है, और आपकी 7-दिन की योजना बताती है कि शुरुआत कहाँ से करें।"

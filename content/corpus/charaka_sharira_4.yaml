@@ -1,0 +1,551 @@
+# Classical passages. This file is the source of truth; sources and licence: content/corpus/LICENSE.
+source_note: Sanskrit (Devanagari and IAST) from the Charak Samhita New Edition digital text (carakasamhitaonline.com),
+  which follows the Jadavji Trikamji Acharya edition. Only the Sanskrit was taken. English and Hindi renderings
+  are the team's own drafts. The site's content is CC BY-NC-SA 4.0, so these passages are too
+  (see content/corpus/LICENSE).
+passages:
+- id: CS-SHA-4.36
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: '36'
+  sanskrit: |-
+    त्रिविधं खलु सत्त्वं- शुद्धं, राजसं, तामसमिति।
+    तत्र शुद्धमदोषमाख्यातं कल्याणांशत्वात्, राजसं सदोषमाख्यातं रोषांशत्वात्, तामसमपि सदोषमाख्यातं मोहांशत्वात्।
+    तेषां तु त्रयाणामपि सत्त्वानामेकैकस्य भेदाग्रमपरिसङ्ख्येयं तरतमयोगाच्छरीरयोनिविशेषेभ्यश्चान्योन्यानुविधानत्वाच्च।
+    शरीरं ह्यपि सत्त्वमनुविधीयते, सत्त्वं च शरीरम्। तस्मात् कतिचित्सत्त्वभेदाननूकाभिनिर्देशेन निदर्शनार्थमनुव्याख्यास्यामः॥३६॥
+  transliteration: |-
+    trividhaṃ khalu sattvaṃ- śuddhaṃ, rājasaṃ, tāmasamiti|
+    tatra śuddhamadoṣamākhyātaṃ kalyāṇāṃśatvāt, rājasaṃ sadoṣamākhyātaṃ roṣāṃśatvāt, tāmasamapi sadoṣamākhyātaṃ mohāṃśatvāt|
+    teṣāṃ tu trayāṇāmapi sattvānāmekaikasya bhedāgramaparisaṅkhyeyaṃ taratamayogāccharīrayoniviśeṣebhyaścānyonyānuvidhānatvācca|
+    śarīraṃ hyapi sattvamanuvidhīyate, sattvaṃ ca śarīram|
+    tasmāt katicit sattvabhedānanūkābhinirdeśena nidarśanārthamanuvyākhyāsyāmaḥ||36||
+  translation:
+    en: 'Satva (the mind) is of three kinds: śuddha (pure), rājasa and tāmasa. The pure is said to be free of defect,
+      because it shares in what is wholesome; the rājasa is said to be defective, because it shares in anger (roṣa);
+      the tāmasa is also defective, because it shares in delusion (moha). Each of the three has countless sub-types,
+      owing to degrees of mixture and to differences of body and birth, for the body follows the mind and the mind
+      follows the body. So, by way of illustration, some types of satva are described by their resemblances.'
+    hi: 'सत्त्व (मन) तीन प्रकार का है: शुद्ध, राजस और तामस। शुद्ध सत्त्व कल्याणकारी अंश के कारण निर्दोष कहा गया
+      है; राजस सत्त्व रोष के अंश के कारण सदोष है; और तामस सत्त्व भी मोह के अंश के कारण सदोष है। तारतम्य और शरीर-योनि
+      के भेद से इन तीनों के असंख्य भेद हैं, क्योंकि शरीर मन का अनुसरण करता है और मन शरीर का। इसलिए उदाहरण के रूप
+      में सत्त्व के कुछ भेद उनकी समानता के आधार पर बताए जाते हैं।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva
+  - satva_classes
+  - sattva
+  - rajas
+  - tamas
+  - three gunas
+  - anger
+  - delusion
+  - मन
+  - गुण
+- id: CS-SHA-4.37.1
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (1)
+  sanskrit: शुचिं सत्याभिसन्धं जितात्मानं संविभागिनं ज्ञानविज्ञानवचनप्रतिवचनसम्पन्नं स्मृतिमन्तं कामक्रोधलोभमानमोहेर्ष्याहर्षामर्षापेतं
+    समं सर्वभूतेषु ब्राह्मं विद्यात् (१)।
+  transliteration: śuciṃ satyābhisandhaṃ jitātmānaṃ saṃvibhāginaṃ jñānavijñānavacanaprativacanasampannaṃ smṛtimantaṃ
+    kāmakrodhalobhamānamoherṣyāharṣāmarṣāpetaṃ samaṃ sarvabhūteṣu brāhmaṃ vidyāt (1)|
+  translation:
+    en: 'Pure, devoted to truth, self-controlled, sharing with others; endowed with knowledge, insight, and skill
+      in speaking and answering; with good memory; free from desire, anger, greed, pride, delusion, envy, exultation
+      and intolerance; and equal towards all beings: know such a person as Brāhma.'
+    hi: 'शुद्ध, सत्यनिष्ठ, जितेन्द्रिय, दूसरों के साथ बाँटने वाला; ज्ञान, विज्ञान तथा बोलने और उत्तर देने की क्षमता
+      से युक्त; स्मृतिवान; काम, क्रोध, लोभ, मान, मोह, ईर्ष्या, हर्ष और अमर्ष से रहित; और सभी प्राणियों के प्रति
+      समभाव रखने वाला: ऐसे व्यक्ति को ब्राह्म सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - brahma
+  - sattva
+  - truth
+  - memory
+  - self-control
+  - equanimity
+- id: CS-SHA-4.37.2
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (2)
+  sanskrit: इज्याध्ययनव्रतहोमब्रह्मचर्यपरमतिथिव्रतमुपशान्तमदमानरागद्वेषमोहलोभरोषं प्रतिभावचनविज्ञानोपधारणशक्तिसम्पन्नमार्षं
+    विद्यात् (२)।
+  transliteration: ijyādhyayanavratahomabrahmacaryaparamatithivratamupaśāntamadamānarāgadveṣamohalobharoṣaṃ pratibhāvacanavijñānopadhāraṇaśaktisampannamārṣaṃ
+    vidyāt (2)|
+  translation:
+    en: 'Devoted to worship, study, vows, sacred offerings and celibacy; hospitable; calm, and free from arrogance,
+      pride, attachment, aversion, delusion, greed and anger; endowed with brilliance of intellect, eloquence, understanding
+      and the power to retain what is learnt: know such a person as Ārṣa.'
+    hi: 'यज्ञ, अध्ययन, व्रत, होम और ब्रह्मचर्य में तत्पर; अतिथि-सत्कार करने वाला; शांत, तथा मद, मान, राग, द्वेष,
+      मोह, लोभ और रोष से रहित; प्रतिभा, वाक्पटुता, विज्ञान और धारण-शक्ति से संपन्न: ऐसे व्यक्ति को आर्ष सत्त्व वाला
+      जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - arsha
+  - sattva
+  - study
+  - discipline
+  - memory
+- id: CS-SHA-4.37.3
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (3)
+  sanskrit: ऐश्वर्यवन्तमादेयवाक्यं यज्वानं शूरमोजस्विनं तेजसोपेतमक्लिष्टकर्माणं दीर्घदर्शिनं धर्मार्थकामाभिरतमैन्द्रं
+    विद्यात् (३)।
+  transliteration: aiśvaryavantamādeyavākyaṃ yajvānaṃ śūramojasvinaṃ tejasopetamakliṣṭakarmāṇaṃ dīrghadarśinaṃ dharmārthakāmābhiratamaindraṃ
+    vidyāt (3)|
+  translation:
+    en: 'Possessing authority, whose words are accepted, a performer of sacrifices, brave, vigorous, radiant, unwearied
+      in action, far-sighted, and devoted to dharma, artha and kāma: know such a person as Aindra.'
+    hi: 'ऐश्वर्यवान, जिसकी बात मानी जाए, यज्ञ करने वाला, शूर, ओजस्वी, तेजस्वी, बिना क्लेश के कर्म करने वाला, दूरदर्शी,
+      और धर्म, अर्थ व काम में रत: ऐसे व्यक्ति को ऐन्द्र सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - aindra
+  - sattva
+  - leadership
+  - courage
+- id: CS-SHA-4.37.4
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (4)
+  sanskrit: लेखास्थवृत्तं प्राप्तकारिणमसम्प्रहार्यमुत्थानवन्तं स्मृतिमन्तमैश्वर्यलम्भिनं व्यपगतरागेर्ष्याद्वेषमोहं
+    याम्यं विद्यात् (४)।
+  transliteration: lekhāsthavṛttaṃ prāptakāriṇamasamprahāryamutthānavantaṃ smṛtimantamaiśvaryalambhinaṃ vyapagatarāgerṣyādveṣamohaṃ
+    yāmyaṃ vidyāt (4)|
+  translation:
+    en: 'Conducting oneself according to propriety, acting at the right time, unassailable, full of initiative,
+      with good memory, attaining authority, and free from attachment, envy, hatred and delusion: know such a person
+      as Yāmya.'
+    hi: 'मर्यादा के अनुसार आचरण करने वाला, उचित समय पर कार्य करने वाला, अडिग, उद्यमी, स्मृतिवान, ऐश्वर्य प्राप्त
+      करने वाला, और राग, ईर्ष्या, द्वेष व मोह से रहित: ऐसे व्यक्ति को याम्य सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - yamya
+  - sattva
+  - discipline
+  - punctuality
+- id: CS-SHA-4.37.5
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (5)
+  sanskrit: शूरं धीरं शुचिमशुचिद्वेषिणं यज्वानमम्भोविहाररतिमक्लिष्टकर्माणं स्थानकोपप्रसादं वारुणं विद्यात् (५)।
+  transliteration: śūraṃ dhīraṃ śucimaśucidveṣiṇaṃ yajvānamambhovihāraratimakliṣṭakarmāṇaṃ sthānakopaprasādaṃ vāruṇaṃ
+    vidyāt (5)|
+  translation:
+    en: 'Brave, patient, pure and averse to impurity, a performer of sacrifices, fond of water sports, unwearied
+      in action, and showing anger and favour only where fitting: know such a person as Vāruṇa.'
+    hi: 'शूर, धीर, शुद्ध और अशुद्धि से द्वेष रखने वाला, यज्ञ करने वाला, जल-क्रीड़ा प्रिय, बिना क्लेश के कर्म करने
+      वाला, और उचित स्थान पर ही क्रोध व प्रसन्नता प्रकट करने वाला: ऐसे व्यक्ति को वारुण सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - varuna
+  - sattva
+  - courage
+  - patience
+  - purity
+- id: CS-SHA-4.37.6
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (6)
+  sanskrit: स्थानमानोपभोगपरिवारसम्पन्नं धर्मार्थकामनित्यं शुचिं सुखविहारं व्यक्तकोपप्रसादं कौबेरं विद्यात् (६)।
+  transliteration: sthānamānopabhogaparivārasampannaṃ dharmārthakāmanityaṃ śuciṃ sukhavihāraṃ vyaktakopaprasādaṃ
+    kauberaṃ vidyāt (6)|
+  translation:
+    en: 'Endowed with position, honour, comforts and attendants; constantly devoted to dharma, artha and kāma; pure;
+      enjoying leisure; and open in anger and favour: know such a person as Kaubera.'
+    hi: 'पद, मान, उपभोग और परिवार से संपन्न; सदा धर्म, अर्थ और काम में लगा; शुद्ध; सुखपूर्वक विहार करने वाला; और
+      क्रोध व प्रसन्नता स्पष्ट प्रकट करने वाला: ऐसे व्यक्ति को कौबेर सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - kaubera
+  - sattva
+  - comfort
+  - status
+- id: CS-SHA-4.37.7
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 37 (7)
+  sanskrit: प्रियनृत्यगीतवादित्रोल्लापकश्लोकाख्यायिकेतिहासपुराणेषु कुशलं गन्धमाल्यानुलेपनवसनस्त्रीविहारकामनित्यमनसूयकं
+    गान्धर्वं विद्यात् (७)।
+  transliteration: priyanṛtyagītavāditrollāpakaślokākhyāyiketihāsapurāṇeṣu kuśalaṃ gandhamālyānulepanavasanastrīvihārakāmanityamanasūyakaṃ
+    gāndharvaṃ vidyāt (7)|
+  translation:
+    en: 'Fond of dance, song, instrumental music and playful talk; skilled in verse, stories, history and the Purāṇas;
+      constantly fond of fragrance, garlands, unguents, fine clothes, the company of women and recreation; and free
+      from envy: know such a person as Gāndharva.'
+    hi: 'नृत्य, गीत, वाद्य और विनोदपूर्ण वार्ता प्रिय; श्लोक, आख्यायिका, इतिहास और पुराणों में कुशल; सुगंध, माला,
+      अनुलेपन, वस्त्र, स्त्री-विहार और आमोद में सदा रुचि रखने वाला; और ईर्ष्या से रहित: ऐसे व्यक्ति को गान्धर्व
+      सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - gandharva
+  - sattva
+  - music
+  - art
+- id: CS-SHA-4.38.1
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (1)
+  sanskrit: शूरं चण्डमसूयकमैश्वर्यवन्तमौपधिकं रौद्रमननुक्रोशमात्मपूजकमासुरं विद्यात् (१)।
+  transliteration: śūraṃ caṇḍamasūyakamaiśvaryavantamaupadhikaṃ raudramananukrośamātmapūjakamāsuraṃ vidyāt (1)|
+  translation:
+    en: 'Brave, fierce, envious, powerful, deceitful, terrifying, pitiless and self-praising: know such a person
+      as Āsura.'
+    hi: 'शूर, उग्र, ईर्ष्यालु, ऐश्वर्यवान, छल करने वाला, रौद्र, निर्दयी और आत्म-प्रशंसक: ऐसे व्यक्ति को आसुर सत्त्व
+      वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - asura
+  - rajas
+  - power
+  - envy
+  - anger
+- id: CS-SHA-4.38.2
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (2)
+  sanskrit: अमर्षिणमनुबन्धकोपं छिद्रप्रहारिणं क्रूरमाहारातिमात्ररुचिमामिषप्रियतमं स्वप्नायासबहुलमीर्ष्युं राक्षसं
+    विद्यात् (२)।
+  transliteration: amarṣiṇamanubandhakopaṃ chidraprahāriṇaṃ krūramāhārātimātrarucimāmiṣapriyatamaṃ svapnāyāsabahulamīrṣyuṃ
+    rākṣasaṃ vidyāt (2)|
+  translation:
+    en: 'Intolerant, holding on to anger, striking at weak points, cruel, with an excessive appetite, very fond
+      of meat, given to much sleep and exertion, and envious: know such a person as Rākṣasa.'
+    hi: 'असहिष्णु, लगातार क्रोध रखने वाला, कमज़ोरी पर प्रहार करने वाला, क्रूर, अत्यधिक भोजन-रुचि वाला, मांसप्रिय,
+      अधिक निद्रा और श्रम वाला, तथा ईर्ष्यालु: ऐसे व्यक्ति को राक्षस सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - rakshasa
+  - rajas
+  - anger
+  - food
+  - sleep
+- id: CS-SHA-4.38.3
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (3)
+  sanskrit: महाशनं स्त्रैणं स्त्रीरहस्काममशुचिं शुचिद्वेषिणं भीरुं भीषयितारं विकृतविहाराहारशीलं पैशाचं विद्यात्
+    (३)।
+  transliteration: mahāśanaṃ straiṇaṃ strīrahaskāmamaśuciṃ śucidveṣiṇaṃ bhīruṃ bhīṣayitāraṃ vikṛtavihārāhāraśīlaṃ
+    paiśācaṃ vidyāt (3)|
+  translation:
+    en: 'Eating a great deal, fond of women and of secret meetings with them, unclean and averse to cleanliness,
+      timid yet frightening to others, and with abnormal habits of recreation and diet: know such a person as Paiśāca.'
+    hi: 'अधिक खाने वाला, स्त्री-प्रिय और एकांत में स्त्री-संग की इच्छा रखने वाला, अशुद्ध और शुद्धता से द्वेष रखने
+      वाला, स्वयं डरपोक पर दूसरों को डराने वाला, और विकृत विहार व आहार वाला: ऐसे व्यक्ति को पैशाच सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - paishacha
+  - rajas
+  - craving
+  - fear
+- id: CS-SHA-4.38.4
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (4)
+  sanskrit: क्रुद्धशूरमक्रुद्धभीरुं तीक्ष्णमायासबहुलं सन्त्रस्तगोचरमाहारविहारपरं सार्पं विद्यात् (४)।
+  transliteration: kruddhaśūramakruddhabhīruṃ tīkṣṇamāyāsabahulaṃ santrastagocaramāhāravihāraparaṃ sārpaṃ vidyāt
+    (4)|
+  translation:
+    en: 'Brave when angry and timid when not, sharp, given to much exertion, fearful in bearing, and absorbed in
+      food and recreation: know such a person as Sārpa.'
+    hi: 'क्रोध में शूर और बिना क्रोध के डरपोक, तीक्ष्ण, अधिक श्रम करने वाला, भयभीत-सा व्यवहार करने वाला, और आहार-विहार
+      में लिप्त: ऐसे व्यक्ति को सार्प सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - sarpa
+  - rajas
+  - anger
+  - fear
+- id: CS-SHA-4.38.5
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (5)
+  sanskrit: आहारकाममतिदुःखशीलाचारोपचारमसूयकमसंविभागिनमतिलोलुपमकर्मशीलं प्रैतं विद्यात् (५)।
+  transliteration: āhārakāmamatiduḥkhaśīlācāropacāramasūyakamasaṃvibhāginamatilolupamakarmaśīlaṃ praitaṃ vidyāt
+    (5)|
+  translation:
+    en: 'Always desiring food, of very painful character, conduct and dealings, envious, not sharing, very greedy
+      and inactive: know such a person as Praita.'
+    hi: 'सदा भोजन की इच्छा रखने वाला, अत्यंत दुःखदायी स्वभाव, आचरण और व्यवहार वाला, ईर्ष्यालु, न बाँटने वाला, अत्यंत
+      लोलुप और कर्महीन: ऐसे व्यक्ति को प्रैत सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - praita
+  - rajas
+  - greed
+  - food
+- id: CS-SHA-4.38.6
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 38 (6)
+  sanskrit: अनुषक्तकाममजस्रमाहारविहारपरमनवस्थितममर्षणमसञ्चयं शाकुनं विद्यात् (६)।
+  transliteration: anuṣaktakāmamajasramāhāravihāraparamanavasthitamamarṣaṇamasañcayaṃ śākunaṃ vidyāt (6)|
+  translation:
+    en: 'Attached to desire, constantly absorbed in food and recreation, unsteady, intolerant, and not given to
+      saving: know such a person as Śākuna.'
+    hi: 'कामनाओं में आसक्त, निरंतर आहार-विहार में लिप्त, अस्थिर, असहिष्णु और संचय न करने वाला: ऐसे व्यक्ति को शाकुन
+      सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - shakuna
+  - rajas
+  - restlessness
+  - pleasure
+- id: CS-SHA-4.39.1
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 39 (1)
+  sanskrit: निराकरिष्णुममेधसं जुगुप्सिताचाराहरं मैथुनपरं स्वप्नशीलं पाशवं विद्यात् (१)।
+  transliteration: nirākariṣṇumamedhasaṃ jugupsitācārāharaṃ maithunaparaṃ svapnaśīlaṃ pāśavaṃ vidyāt (1)|
+  translation:
+    en: 'Obstinately resisting, of poor intellect, of contemptible conduct and diet, and given to sexual indulgence
+      and to sleep: know such a person as Pāśava.'
+    hi: 'हठपूर्वक निषेध करने वाला, मंदबुद्धि, निंदनीय आचरण और आहार वाला, मैथुन में लिप्त और अधिक सोने वाला: ऐसे
+      व्यक्ति को पाशव सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - pashava
+  - tamas
+  - sleep
+  - inertia
+- id: CS-SHA-4.39.2
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 39 (2)
+  sanskrit: भीरुमबुधमाहारलुब्धमनवस्थितमनुषक्तकामक्रोधं सरणशीलं तोयकामं मात्स्यं विद्यात् (२)।
+  transliteration: bhīrumabudhamāhāralubdhamanavasthitamanuṣaktakāmakrodhaṃ saraṇaśīlaṃ toyakāmaṃ mātsyaṃ vidyāt
+    (2)|
+  translation:
+    en: 'Timid, unwise, greedy for food, unsteady, persistently given to desire and anger, fond of moving about
+      and fond of water: know such a person as Mātsya.'
+    hi: 'डरपोक, अज्ञानी, भोजन का लोभी, अस्थिर, काम और क्रोध में निरंतर लिप्त, घूमते रहने वाला और जल-प्रिय: ऐसे व्यक्ति
+      को मात्स्य सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - matsya
+  - tamas
+  - fear
+  - restlessness
+- id: CS-SHA-4.39.3
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: 39 (3)
+  sanskrit: अलसं केवलमभिनिविष्टमाहारे सर्वबुद्ध्यङ्गहीनं वानस्पत्यं विद्यात् (३)।
+  transliteration: alasaṃ kevalamabhiniviṣṭamāhāre sarvabuddhyaṅgahīnaṃ vānaspatyaṃ vidyāt (3)|
+  translation:
+    en: 'Indolent, wholly absorbed in food, and lacking all the faculties of the intellect: know such a person as
+      Vānaspatya.'
+    hi: 'आलसी, केवल भोजन में लिप्त, और सभी बौद्धिक क्षमताओं से रहित: ऐसे व्यक्ति को वानस्पत्य सत्त्व वाला जानें।'
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_type
+  - vanaspatya
+  - tamas
+  - inertia
+  - food
+- id: CS-SHA-4.40
+  text_name: Charaka Samhita
+  section: Sharira Sthana
+  chapter: '4'
+  verse: '40'
+  sanskrit: इत्यपरिसङ्ख्येयभेदानां त्रयाणामपि सत्त्वानां भेदैकदेशो व्याख्यातः; शुद्धस्य सत्त्वस्य सप्तविधो ब्रह्मर्षिशक्रयमवरुणकुबेरगन्धर्वसत्त्वानुकारेण,
+    राजसस्य षड्विधो दैत्यपिशाचराक्षससर्पप्रेतशकुनिसत्त्वानुकारेण, तामसस्य त्रिविधः पशुमत्स्यवनस्पतिसत्त्वानुकारेण,
+    कथं च यथासत्त्वमुपचारः स्यादिति॥४०॥
+  transliteration: ityaparisaṅkhyeyabhedānāṃ trayāṇāmapi sattvānāṃ bhedaikadeśo vyākhyātaḥ; śuddhasya sattvasya
+    saptavidho brahmarṣiśakrayamavaruṇakuberagandharvasattvānukāreṇa, rājasasya ṣaḍvidho daityapiśācarākṣasasarpapretaśakunisattvānukāreṇa,
+    tāmasasya trividhaḥ paśumatsyavanaspatisattvānukāreṇa, kathaṃ ca yathāsattvamupacāraḥ syāditi||40||
+  translation:
+    en: Thus a part of the countless varieties of the three kinds of satva has been explained. The pure satva is
+      of seven kinds, resembling Brahmā, the ṛṣis, Śakra (Indra), Yama, Varuṇa, Kubera and the Gandharvas; the rājasa
+      is of six kinds, resembling the daityas, piśācas, rākṣasas, serpents, pretas and birds; and the tāmasa is
+      of three kinds, resembling animals, fish and plants. It has also been shown how each should be cared for according
+      to their satva.
+    hi: इस प्रकार तीनों सत्त्वों के असंख्य भेदों का एक अंश बताया गया। शुद्ध सत्त्व के सात भेद ब्रह्मा, ऋषि, इन्द्र,
+      यम, वरुण, कुबेर और गन्धर्व के समान हैं; राजस सत्त्व के छह भेद दैत्य, पिशाच, राक्षस, सर्प, प्रेत और शकुनि (पक्षी)
+      के समान; और तामस सत्त्व के तीन भेद पशु, मत्स्य और वनस्पति के समान। साथ ही यह भी बताया गया कि सत्त्व के अनुसार
+      उपचार कैसे हो।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: https://www.carakasamhitaonline.com/index.php?title=Mahatigarbhavakranti_Sharira
+  edition: Charaka Samhita with Āyurveda Dīpikā of Cakrapāṇidatta, ed. Vaidya Jadavji Trikamji Acharya (Nirnaya
+    Sagar Press), verse numbering as in that edition
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - manas
+  - satva_summary
+  - sixteen types
+  - sattva
+  - rajas
+  - tamas

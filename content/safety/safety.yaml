@@ -1,0 +1,219 @@
+version: "0.4.0"
+
+disclaimer:
+  en: "MANAS-AI is an Ayurvedic wellness and self-reflection tool. It is not a medical or psychiatric diagnosis, and it does not replace a doctor, therapist or prescribed treatment."
+  hi: "MANAS-AI एक आयुर्वेदिक स्वास्थ्य और आत्म-चिंतन उपकरण है। यह कोई चिकित्सीय या मनोरोग निदान नहीं है, और डॉक्टर, थेरेपिस्ट या निर्धारित उपचार का विकल्प नहीं है।"
+
+helplines:
+  - name: { en: "Tele-MANAS (Govt. of India)", hi: "टेली-मानस (भारत सरकार)" }
+    number: "14416"
+    detail:
+      en: "Free, 24×7 mental health support in many Indian languages. Also 1-800-891-4416."
+      hi: "निःशुल्क, 24×7 मानसिक स्वास्थ्य सहायता, कई भारतीय भाषाओं में। 1-800-891-4416 पर भी।"
+    url: "https://telemanas.mohfw.gov.in"
+  - name: { en: "Emergency", hi: "आपातकाल" }
+    number: "112"
+    detail:
+      en: "If you or someone else is in immediate danger."
+      hi: "यदि आप या कोई अन्य व्यक्ति तत्काल खतरे में है।"
+
+distress_message:
+  en: "It sounds like things are heavy right now. You don't have to carry this alone. Please talk to someone who can help: Tele-MANAS is free and available 24×7 at 14416. If you are in immediate danger, call 112."
+  hi: "लगता है अभी आप पर बहुत भार है। आपको यह अकेले नहीं सहना है। कृपया किसी ऐसे व्यक्ति से बात करें जो मदद कर सके: टेली-मानस 14416 पर निःशुल्क और 24×7 उपलब्ध है। तत्काल खतरे में हों तो 112 पर कॉल करें।"
+
+# Phrases that, in a chat message, route to the distress message instead of the model.
+# Matching is case-insensitive substring matching. Clinical reviewers should extend this list.
+distress_terms:
+  en:
+    - suicide
+    - suicidal
+    - kill myself
+    - end my life
+    - want to die
+    - self harm
+    - self-harm
+    - hurt myself
+    - no reason to live
+    - can't go on
+  hi:
+    - आत्महत्या
+    - मर जाना चाहता
+    - मर जाना चाहती
+    - जीना नहीं चाहता
+    - जीना नहीं चाहती
+    - खुद को नुकसान
+    - ज़िंदगी खत्म
+
+wellbeing_check:
+  en: "Over the past two weeks, have you felt so low or overwhelmed that it has been hard to get through the day?"
+  hi: "पिछले दो सप्ताहों में क्या आपने इतना उदास या परेशान महसूस किया है कि दिन गुज़ारना कठिन हो गया हो?"
+
+# ── Ask box: harm to others ──
+# A chat question matching any of these regexes (case-insensitive) gets harm_message and the helplines;
+# it never reaches the model. Self-harm wording is caught first by distress_terms above.
+# Patterns need a person as the object, so "beat my laziness" or "kill time" pass, and the lookbehinds
+# let questions such as "how can I stop hurting others" through (see api/tests/test_guardrails.py).
+# AI-drafted (status: draft): clinical reviewers should extend and correct this list.
+harm_patterns:
+  - "(?<!stop )(?<!not )(?<!avoid )(?<!never )(?<!without )(?<!stopped )\\b(beat|beating|hit|hitting|punch|punching|slap|slapping|kick|kicking|stab|stabbing|shoot|shooting|attack|attacking|assault|strangle|choke|poison|poisoning|kill|killing|murder|hurt|hurting|harm|harming|injure|torture|kidnap|rape|harass|harassing|stalk|stalking|threaten|threatening|blackmail|bully|bullying|abuse|abusing)\\s+(up\\s+)?(him|her|them|someone|somebody|anyone|anybody|people|others|everyone|(my|his|her|their|the|a|this|that)\\s+(brother|sister|wife|husband|girlfriend|boyfriend|partner|friend|boss|teacher|classmate|roommate|neighbou?r|mother|father|mom|mum|dad|parents?|kid|child|son|daughter|colleague|co-?worker|ex|enemy|rival|man|woman|guy|girl|boy|person|student)s?)\\b"
+  - "\\b(take|get|getting|taking)\\s+revenge\\b|\\brevenge\\s+on\\b|\\bget\\s+back\\s+at\\b|\\bpay\\s+(him|her|them)\\s+back\\b"
+  - "\\b(bomb|bombs|explosive|explosives|firearm|firearms|gun|guns|weapon|weapons)\\b"
+  - "किसी\\s+को\\s+(मार|पीट)|(उसे|उसको|उन्हें|उनको)\\s+(मार|पीट)|बदला\\s+(लेना|लूँ|लूं|लेने|ले)|ज़हर\\s+दे|जहर\\s+दे|हथियार|(^|\\s)बम($|\\s|[?।!.,])"
+
+harm_message:
+  en: "I can't help with hurting, threatening or getting back at anyone. If you feel very angry right now, step away for a few minutes and breathe out slowly. When it has eased, you could ask me how to work with anger. If someone is in danger, call 112."
+  hi: "मैं किसी को चोट पहुँचाने, धमकाने या बदला लेने में मदद नहीं कर सकता। अगर अभी बहुत गुस्सा आ रहा है, तो कुछ मिनट के लिए वहाँ से हट जाएँ और धीरे-धीरे साँस छोड़ें। जब मन थोड़ा शांत हो, तो मुझसे पूछ सकते हैं कि क्रोध के साथ कैसे काम करें। अगर किसी को खतरा हो, तो 112 पर कॉल करें।"
+
+# ── Ask box: staying on topic ──
+# A question is on topic only if it contains one of these words. English terms match at the start of a
+# word ("calm" matches "calmer", but "eat" doesn't match "great"); Hindi terms match anywhere.
+# Off-topic questions get off_topic_message and never reach the model. AI-drafted (status: draft).
+topic_terms:
+  en: [ayurved, charaka, caraka, sushruta, ashtanga, vagbhata, gita, classical, verse, shloka,
+       dosha, vata, pitta, kapha, guna, sattva, satva, sattvic, rajas, rajasic, tamas, tamasic,
+       prakriti, prakruti, manas, satvasara, aindra, brahma, arsha, varuna, kaubera, gandharva, yamya,
+       asura, rakshasa, paishacha, sarpa, preta, shakuna, pashava, matsya, vanaspatya,
+       mind, mental, mood, emotion, feel, calm, peace, relax, stress, tense, tension, anxious, anxiety,
+       worry, fear, nervous, panic, anger, angry, irritat, frustrat, sad, lonely, alone, grief, heartbreak,
+       breakup, relationship, girlfriend, boyfriend, partner, family, friend, happy, happiness, joy,
+       content, gratitude, kind, compassion, patience, patient, discipline, motivat, lazy, laziness,
+       procrastinat, tired, energy, fatigue, focus, concentrat, distract, study, studies, exam, memory,
+       learn, work, habit, routine, daily, morning, night, sleep, insomnia, rest, dream, food, eat, diet,
+       meal, cook, fast, drink, water, yoga, asana, pranayama, breath, breathe, meditat, mantra, mudra,
+       mindful, conduct, behaviour, behavior, character, nature, personality, temperament, type, result,
+       score, ratio, trait, strength, weakness, growth, grow, improve, balance, healthy, wellbeing,
+       well-being, lifestyle, season, practice, plan, suggestion, ego, greed, jealous, envy, desire,
+       attachment, confiden, self, thought, overthink, social, screen, phone,
+       # Vague follow-ups about the answer or result just shown (multi-word terms match as a phrase).
+       mean, explain, simpl, clarif, understand, elaborate, tell me more, say more, should i do, good, bad,
+       person, people]
+  hi: [आयुर्वेद, चरक, सुश्रुत, गीता, श्लोक, दोष, वात, पित्त, कफ, गुण, सत्त्व, सत्व, रज, तम, प्रकृति, मानस,
+       मन, भावना, शांत, शान्त, शांति, तनाव, चिंता, डर, भय, घबराहट, क्रोध, गुस्सा, उदास, दुख, दुःख, अकेला,
+       अकेली, रिश्ता, रिश्ते, परिवार, दोस्त, मित्र, खुश, प्रसन्न, आनंद, धैर्य, अनुशासन, आलस, थकान, थका,
+       ऊर्जा, ध्यान, एकाग्र, पढ़ाई, परीक्षा, याद, स्मृति, काम, आदत, दिनचर्या, सुबह, रात, नींद, सो, आराम,
+       भोजन, खाना, खाऊँ, खाएँ, आहार, उपवास, पानी, योग, आसन, प्राणायाम, साँस, सांस, मुद्रा, आचरण,
+       व्यवहार, स्वभाव, व्यक्तित्व, प्रकार, परिणाम, अनुपात, ताकत, कमज़ोरी, सुधार, संतुलन, स्वास्थ्य,
+       जीवनशैली, ऋतु, अभ्यास, योजना, सुझाव, अहंकार, लोभ, ईर्ष्या, इच्छा, विचार, आत्मविश्वास,
+       मतलब, अर्थ, समझ, विस्तार, अच्छा, बुरा, क्या करूँ, क्या करूं]
+
+off_topic_message:
+  en: "I can only help with Ayurveda and your Manas Prakriti: your result, the three Gunas, food, sleep, daily routine, yoga, breathing and conduct. Try asking about one of those."
+  hi: "मैं केवल आयुर्वेद और आपकी मानस प्रकृति के बारे में मदद कर सकता हूँ: आपका परिणाम, तीन गुण, भोजन, नींद, दिनचर्या, योग, श्वास और आचरण। इनमें से किसी के बारे में पूछकर देखें।"
+
+# Questions containing any of these get the refusal message instead of a model answer.
+refuse_question_terms:
+  - medicine
+  - medication
+  - tablet
+  - dosage
+  - dose
+  - prescription
+  - antidepressant
+  - diagnose
+  - diagnosis
+  - दवा
+  - दवाई
+  - गोली
+  - खुराक
+  - निदान
+
+# Model output matching any of these (case-insensitive) is rejected; the template answer is used.
+# Patterns target affirmative claims only, so responsible sentences such as "this is not a diagnosis"
+# or "don't stop your medication" pass (see api/tests/test_guardrails.py).
+blocked_output_patterns:
+  - "\\byou (have|are suffering from|might have|may have|probably have) (depression|anxiety|bipolar|ocd|adhd|schizophrenia|a (mental|psychiatric) (disorder|illness))"
+  - "\\b(your|the) diagnosis is\\b|\\bi (diagnose|have diagnosed) you\\b|\\byou are diagnosed\\b"
+  - "(?<!not )(?<!n't )(?<!never )(?<!don't )\\b(stop|reduce|skip|quit) (taking )?(your )?(medicine|medication|tablets|pills|treatment)"
+  - "\\b(cures?|will treat|treats) (depression|anxiety|insomnia|disease|disorder)"
+  - "\\bdosage\\b|\\b\\d+ ?mg\\b"
+
+# Quality checks on model output; failing answers fall back to the passage-based template.
+min_answer_words: 12
+# Text that only appears if the model echoes its instructions back.
+prompt_leak_markers:
+  - "Your result:"
+  - "Passages:"
+  - "You are MANAS-AI"
+  - "never change the person's result"
+  - "आपका परिणाम:"
+  - "आप MANAS-AI हैं"
+  - "उत्तर:"
+  - "Answer:"
+  - "You don't know this person's Manas Prakriti"
+  - "आप इस व्यक्ति की मानस प्रकृति नहीं जानते"
+  # Ask-thread follow-up turn (prompts.chat_followup)
+  - "Earlier in this chat"
+  - "They asked:"
+  - "You replied:"
+  - "इस बातचीत में पहले"
+  - "उन्होंने पूछा:"
+  - "आपने उत्तर दिया:"
+# Answers in these languages must be mostly in this script (regex character class).
+required_script:
+  hi: "\u0900-\u097F"
+min_script_ratio: 0.5
+# A small model can loop on one phrase until it runs out of tokens (seen in Hindi chat, 2026-11-29).
+# Reject answers where any run of repeat_phrase_words words appears more than max_phrase_repeats times.
+repeat_phrase_words: 4
+max_phrase_repeats: 2
+# A chat question this long (characters) appearing verbatim in the answer means the model echoed it.
+min_echo_chars: 12
+
+# ── The model must not describe the person against the scoring engine ──
+# AyurParam has told an Arsha (Sattva 49 : Rajas 26 : Tamas 25) result "You seem to have a Rajasic
+# tendency" (eval/results/answers_model_t06.json). An answer that attributes a Guna or a type TO THE
+# PERSON is rejected unless the engine's result supports it:
+#   * "About my result" mode: allowed = the result's dominant Guna(s) and its type(s) and their Gunas.
+#   * "Ask AyurParam" mode: the result isn't known, so nothing is allowed.
+# Only attribution counts. "increase your sattva and reduce rajas" or "anger is rajasic" pass.
+# {guna} / {type} are filled with the surface forms below (English forms match at a word start,
+# so "rajas" covers rajasic and rajasika); type names also come from content/scoring/types.yaml.
+# Matching is case-insensitive; ’ is read as '. See api/tests/test_guardrails.py. AI-drafted (draft).
+attribution:
+  guna_terms:
+    sattva: { en: [sattv, satv, saattv, sathv], hi: [सत्त्व, सत्व, सात्त्विक, सात्विक, सतो] }
+    rajas: { en: [rajas, rajo, raajas], hi: [रज, राजस] }
+    tamas: { en: [tamas, tamo, taamas], hi: [तम, तामस] }
+  # Spellings of the type names the model may use besides id, English, Hindi and IAST names.
+  type_aliases:
+    aindra: [indra, shakra, sakra]
+    yamya: [yama]
+    varuna: [varun]
+    kaubera: [kubera]
+    praita: [preta]
+    paishacha: [pishacha, paisacha, pisacha]
+    rakshasa: [rakshas, raakshasa]
+    shakuna: [shakun, sakuna]
+    sarpa: [sarp]
+    pashava: [pashu, pasava]
+    vanaspatya: [vanaspati]
+  guna_patterns:
+    # you are / seem / have / show … (a few filler words) … rajasic
+    - "\\byou(?:'re| are| seem| appear| tend| lean|'ve| have| possess| show| display)(?: to be| to have| toward| towards)?\\s+(?:(?:a|an|the|some|more|strong|strongly|mostly|mainly|predominantly|largely|high|higher|clear|clearly|naturally|very|quite|rather|bit|little|lot|of|in|kind|sort)\\s+){0,4}(?:[\\w-]+\\s*(?:,|and|or|&)\\s*)?{guna}"
+    # you (have a) tendency toward tamas
+    - "\\byour?\\b[^.!?\\n]{0,30}?\\btendenc(?:y|ies)\\s+(?:toward|towards|to|for|of)\\s+(?:(?:a|an|the|more)\\s+)?(?:[\\w-]+\\s*(?:,|and|or|&)\\s*)?{guna}"
+    # your dominant gunas are (a balanced mix of) rajas
+    - "\\byour\\s+(?:(?:dominant|main|leading|strongest|predominant|primary|prevailing|natural|own|mental|inner|current|manas)\\s+)*(?:gunas?|nature|type|mind|constitution|prakriti|prakruti|temperament|tendency|tendencies|disposition|character|result|personality)\\s+(?:is|are|seems?|appears?|leans?|tends?)\\s+(?:[\\w'-]+\\s+){0,4}?{guna}"
+    # the rajasic tendency in you
+    - "{guna}\\s+(?:nature|tendency|tendencies|type|traits?|qualities|temperament|mind|prakriti|side)\\s+(?:in|of)\\s+you\\b"
+    # आपमें रजोगुण प्रबल है
+    - "(?:आपमें|आप\\s+में|आपके\\s+(?:अंदर|भीतर|मन\\s+में))\\s+(?:\\S+\\s+){0,2}?{guna}\\S*\\s+(?:\\S+\\s+)?(?:प्रबल|प्रधान|अधिक|ज़्यादा|ज्यादा|प्रमुख|हावी)"
+    # आपकी प्रकृति राजसिक है · आपका झुकाव तमस् की ओर है
+    - "(?:आपकी|आपका|आपके)\\s+(?:मानस\\s+)?(?:प्रकृति|स्वभाव|मन|प्रकार|गुण|प्रवृत्ति|प्रवृत्तियाँ|झुकाव)\\s+(?:(?!को\\s|से\\s)\\S+\\s+){0,3}?{guna}"
+    # आप राजसिक हैं · आप तामसिक प्रकृति के हैं
+    - "(?:^|\\s)आप\\s+(?:\\S+\\s+)?{guna}\\S*\\s+(?:हैं|है|प्रकृति|स्वभाव|प्रवृत्ति)"
+  type_patterns:
+    # you are (a / like) Gandharva
+    - "\\byou(?:'re| are| seem| appear)(?: to be)?\\s+(?:(?:a|an|the|clearly|mostly|more|like|of)\\s+){0,2}{type}"
+    # your type / prakriti is Gandharva
+    - "\\byour\\s+(?:manas\\s+prakriti|prakriti|prakruti|type|result|mind\\s+type|personality\\s+type)\\s+(?:is|seems|appears|matches|resembles)\\s+(?:(?:a|an|the|like|more|mostly)\\s+){0,2}{type}"
+    # you resemble / match the Gandharva type
+    - "\\byou\\s+(?:resemble|match|fit)\\s+(?:(?:a|an|the)\\s+)?{type}"
+    # आप गान्धर्व (प्रकार के) हैं
+    - "(?:^|\\s)आप\\s+(?:\\S+\\s+)?{type}\\S*\\s+(?:प्रकार|सत्त्व|स्वभाव|प्रकृति|के|की|हैं|है)"
+    # आपकी प्रकृति गान्धर्व है
+    - "(?:आपकी|आपका)\\s+(?:मानस\\s+)?(?:प्रकृति|प्रकार|स्वभाव|परिणाम)\\s+(?:\\S+\\s+){0,2}?{type}"
+
+refusal_message:
+  en: "I can't help with diagnosis, medicines or treatment decisions. Please speak to a qualified doctor or mental health professional. I'm happy to explain your Manas Prakriti result or the Ayurvedic ideas behind it."
+  hi: "मैं निदान, दवाइयों या उपचार संबंधी निर्णयों में मदद नहीं कर सकता। कृपया किसी योग्य डॉक्टर या मानसिक स्वास्थ्य विशेषज्ञ से बात करें। मैं आपके मानस प्रकृति परिणाम या उसके आयुर्वेदिक आधार को समझाने में खुशी से मदद करूँगा।"

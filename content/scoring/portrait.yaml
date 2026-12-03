@@ -1,0 +1,82 @@
+# "About you": the two or three plain-language lines shown with every result.
+#
+# The text is assembled by rules from the person's own scores, never by the language model:
+#   1. a lead line from the dominant Guna (`co_dominant` when two are within the co-dominant margin,
+#      `all_balanced` when all three are, so the line never leaves out a Guna the result rests on),
+#   2. their strongest qualities: `strengths` facets at or above `strength_min`, at most `max_strengths`,
+#   3. one growth area: the highest `growth` facet at or above `growth_min`.
+#      A strength listed under `conflicts` for that growth area is skipped, so the lines never say
+#      "steady under pressure" and "worry" about the same person; the next strength that fits is used.
+# Facets in neither list (e.g. enjoyment) are never mentioned. `{a}`, `{b}`, `{c}` are filled with the
+# phrases below (or Guna names for the lead lines). Results with response-quality flags get no portrait.
+#
+# Wording rules: describe tendencies, not verdicts; no shaming words for Rajas or Tamas; no clinical terms.
+# This is a prototype draft for BAMS review.
+
+version: "0.2.0"
+status: draft
+reviewed_by: null
+
+strength_min: 0.65
+growth_min: 0.65   # keep equal to recommendations facet_high_threshold, so the plan has practices for it
+max_strengths: 2
+
+lead:
+  sattva:
+    en: "Your answers show a mind led by Sattva: you tend to think clearly, stay balanced and act with self-control."
+    hi: "आपके उत्तर सत्त्व-प्रधान मन दिखाते हैं: आप प्रायः स्पष्ट सोचते हैं, संतुलित रहते हैं और संयम से काम करते हैं।"
+  rajas:
+    en: "Your answers show a mind led by Rajas: you are active and driven, and you feel things strongly."
+    hi: "आपके उत्तर रजस्-प्रधान मन दिखाते हैं: आप सक्रिय और महत्वाकांक्षी हैं, और बातों को गहराई से महसूस करते हैं।"
+  tamas:
+    en: "Your answers show Tamas leading for now: you value rest and stability, and getting started can take extra effort."
+    hi: "आपके उत्तरों में अभी तमस् प्रमुख है: आप विश्राम और स्थिरता को महत्व देते हैं, और शुरुआत करने में अधिक प्रयास लग सकता है।"
+co_dominant:
+  en: "Your answers show {a} and {b} in close balance, so both shape how you think and act."
+  hi: "आपके उत्तरों में {a} और {b} लगभग बराबर हैं, इसलिए दोनों आपके सोचने और काम करने के ढंग को आकार देते हैं।"
+all_balanced:
+  en: "Your answers show {a}, {b} and {c} in close balance, so no single Guna leads; each shapes you in turn."
+  hi: "आपके उत्तरों में {a}, {b} और {c} लगभग बराबर हैं, इसलिए कोई एक गुण प्रमुख नहीं है; तीनों बारी-बारी से आपको आकार देते हैं।"
+
+strengths_two:
+  en: "Your clearest strengths are {a} and {b}."
+  hi: "आपकी सबसे स्पष्ट शक्तियाँ हैं: {a} और {b}।"
+strengths_one:
+  en: "Your clearest strength is {a}."
+  hi: "आपकी सबसे स्पष्ट शक्ति है: {a}।"
+strengths_none:
+  en: "No single strength stands out clearly in your answers yet."
+  hi: "आपके उत्तरों में अभी कोई एक शक्ति स्पष्ट रूप से उभरकर नहीं आती।"
+growth_one:
+  en: "The area most worth gentle attention is {a}, and your plan includes practices for it."
+  hi: "जिस पर सबसे अधिक ध्यान देना उपयोगी होगा, वह है {a}; आपकी योजना में इसके लिए अभ्यास शामिल हैं।"
+growth_none:
+  en: "Nothing pulls strongly against your balance; the plan helps you keep it steady."
+  hi: "कोई भी प्रवृत्ति आपके संतुलन को अधिक नहीं बिगाड़ती; योजना इसे स्थिर बनाए रखने में मदद करती है।"
+
+strengths:
+  clarity:    { en: "clear thinking",                  hi: "स्पष्ट सोच" }
+  memory:     { en: "a good memory",                   hi: "अच्छी स्मरण शक्ति" }
+  steadiness: { en: "steadiness under pressure",       hi: "दबाव में स्थिरता" }
+  restraint:  { en: "self-restraint",                  hi: "आत्म-संयम" }
+  integrity:  { en: "honesty",                         hi: "ईमानदारी" }
+  compassion: { en: "kindness and generosity",         hi: "दया और उदारता" }
+  discipline: { en: "a steady routine",                hi: "नियमित दिनचर्या" }
+  courage:    { en: "courage and initiative",          hi: "साहस और पहल" }
+  aesthetic:  { en: "a feel for art and music",        hi: "कला और संगीत की समझ" }
+
+growth:
+  reactivity:  { en: "quick anger",                     hi: "जल्दी आने वाला क्रोध" }
+  fearfulness: { en: "worry",                           hi: "चिंता" }
+  instability: { en: "restlessness",                    hi: "चंचलता" }
+  indulgence:  { en: "cravings for food and sleep",     hi: "भोजन और नींद की लालसा" }
+  inertia:     { en: "low energy for starting things",  hi: "काम शुरू करने में ऊर्जा की कमी" }
+  dominance:   { en: "the pull of status and winning",  hi: "प्रतिष्ठा और जीत का खिंचाव" }
+
+# A strength is not named together with a growth area it contradicts.
+conflicts:
+  steadiness: [fearfulness, instability, reactivity]
+  courage:    [fearfulness, inertia]
+  discipline: [inertia, indulgence]
+  restraint:  [indulgence, reactivity]
+  compassion: [dominance]

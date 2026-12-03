@@ -1,0 +1,275 @@
+# MANAS-AI questionnaire, prototype instrument v0.1.
+#
+# These statements are OPERATIONAL interpretations of classical descriptions (CS Sha 4.36–40),
+# written in neutral, present-day language for adults aged 18–35. They are NOT classical quotations
+# and NOT diagnostic criteria. Every item is `draft` until the BAMS reviewers sign it off.
+#
+# Writing rules used:
+#   - describe lasting tendencies ("usually", "by nature"), not this week's mood
+#   - no clinical symptoms (no depression or anxiety screening items)
+#   - no shaming wording for Rajas or Tamas tendencies
+#   - a mix of positively and negatively keyed items to reduce agree-bias
+# Scoring weights live in content/scoring/weights.yaml.
+
+version: "0.2.1"
+status: draft
+reviewed_by: null
+
+scale:
+  id: likert5
+  min: 1
+  max: 5
+  labels:
+    - { value: 1, en: "Strongly disagree", hi: "बिल्कुल असहमत" }
+    - { value: 2, en: "Disagree",          hi: "असहमत" }
+    - { value: 3, en: "Neutral",           hi: "न सहमत न असहमत" }
+    - { value: 4, en: "Agree",             hi: "सहमत" }
+    - { value: 5, en: "Strongly agree",    hi: "पूरी तरह सहमत" }
+
+instruction:
+  en: "Answer for how you usually are, over the last few years, not just how you feel today."
+  hi: "जैसे आप आमतौर पर पिछले कुछ वर्षों से हैं, वैसे उत्तर दें, केवल आज की भावना के अनुसार नहीं।"
+
+# A short pause after every `break_every` answers: a progress note and an optional one-minute
+# breath. 0 turns breaks off. It does not change which items are asked or how they are scored.
+break_every: 11
+
+items:
+  # ── Buddhi: understanding and decision-making ──
+  - id: Q-BUD-01
+    domain: buddhi
+    text:
+      en: "I like to understand the reason behind something before I accept it."
+      hi: "किसी बात को मानने से पहले मैं उसका कारण समझना पसंद करता/करती हूँ।"
+  - id: Q-BUD-02
+    domain: buddhi
+    text:
+      en: "When I decide something, I can usually see how it will play out in the long run."
+      hi: "कोई निर्णय लेते समय मैं प्रायः देख पाता/पाती हूँ कि आगे चलकर उसका क्या परिणाम होगा।"
+  - id: Q-BUD-03
+    domain: buddhi
+    text:
+      en: "I enjoy reading, learning or discussing ideas in my free time."
+      hi: "खाली समय में मुझे पढ़ना, सीखना या विचारों पर चर्चा करना अच्छा लगता है।"
+  - id: Q-BUD-04
+    domain: buddhi
+    text:
+      en: "Thinking through complicated problems tires me, so I avoid it when I can."
+      hi: "जटिल समस्याओं पर सोचना मुझे थका देता है, इसलिए जहाँ हो सके मैं उससे बचता/बचती हूँ।"
+  - id: Q-BUD-05
+    domain: buddhi
+    text:
+      en: "I can tell the difference between what I want right now and what is actually good for me."
+      hi: "मैं समझ पाता/पाती हूँ कि अभी मुझे क्या चाहिए और वास्तव में मेरे लिए क्या अच्छा है।"
+
+  # ── Smriti: memory and recall ──
+  - id: Q-SMR-01
+    domain: smriti
+    text:
+      en: "I remember what I learn for a long time."
+      hi: "जो मैं सीखता/सीखती हूँ, वह मुझे लंबे समय तक याद रहता है।"
+  - id: Q-SMR-02
+    domain: smriti
+    text:
+      en: "I easily recall names, details and past conversations."
+      hi: "मुझे नाम, बारीक बातें और पुरानी बातचीत आसानी से याद आ जाती हैं।"
+  - id: Q-SMR-03
+    domain: smriti
+    text:
+      en: "I often forget commitments unless someone reminds me."
+      hi: "जब तक कोई याद न दिलाए, मैं अक्सर अपने किए वादे भूल जाता/जाती हूँ।"
+  - id: Q-SMR-04
+    domain: smriti
+    text:
+      en: "I learn from past mistakes and rarely repeat the same one."
+      hi: "मैं पिछली गलतियों से सीखता/सीखती हूँ और वही गलती कम ही दोहराता/दोहराती हूँ।"
+  - id: Q-SMR-05
+    domain: smriti
+    text:
+      en: "I hold on to hurtful things people said long after the moment has passed."
+      hi: "लोगों की चुभने वाली बातें मेरे मन में बहुत समय तक बनी रहती हैं।"
+
+  # ── Dhriti: steadiness and perseverance ──
+  - id: Q-DHR-01
+    domain: dhriti
+    text:
+      en: "Once I start something important, I see it through even when it gets boring."
+      hi: "कोई महत्वपूर्ण काम शुरू करने के बाद, उबाऊ लगने पर भी मैं उसे पूरा करता/करती हूँ।"
+  - id: Q-DHR-02
+    domain: dhriti
+    text:
+      en: "My interests and goals change often."
+      hi: "मेरी रुचियाँ और लक्ष्य अक्सर बदलते रहते हैं।"
+  - id: Q-DHR-03
+    domain: dhriti
+    text:
+      en: "I stay composed in difficult situations."
+      hi: "कठिन परिस्थितियों में भी मैं शांत रहता/रहती हूँ।"
+  - id: Q-DHR-04
+    domain: dhriti
+    text:
+      en: "A small setback can make me drop a plan altogether."
+      hi: "छोटी-सी रुकावट से भी मैं पूरी योजना छोड़ देता/देती हूँ।"
+  - id: Q-DHR-05
+    domain: dhriti
+    text:
+      en: "I feel restless when I have to sit still and wait."
+      hi: "जब मुझे चुपचाप बैठकर इंतज़ार करना पड़ता है, तो मैं बेचैन हो जाता/जाती हूँ।"
+
+  # ── Emotional responses ──
+  - id: Q-EMO-01
+    domain: emotion
+    text:
+      en: "I get angry quickly, even over small things."
+      hi: "मुझे छोटी-छोटी बातों पर भी जल्दी गुस्सा आ जाता है।"
+  - id: Q-EMO-02
+    domain: emotion
+    text:
+      en: "I can feel happy about other people's success without comparing myself."
+      hi: "मैं दूसरों की सफलता पर बिना अपनी तुलना किए खुश हो सकता/सकती हूँ।"
+  - id: Q-EMO-03
+    domain: emotion
+    text:
+      en: "By nature I am easily startled, or quick to worry about what might go wrong."
+      hi: "स्वभाव से मैं जल्दी घबरा जाता/जाती हूँ या यह सोचकर चिंतित हो जाता/जाती हूँ कि कुछ गलत न हो जाए।"
+  - id: Q-EMO-04
+    domain: emotion
+    text:
+      en: "My mood can swing between excitement and irritation within the same day."
+      hi: "एक ही दिन में मेरा मन उत्साह और चिड़चिड़ेपन के बीच झूल सकता है।"
+  - id: Q-EMO-05
+    domain: emotion
+    text:
+      en: "When I am upset, I calm down and move on fairly soon."
+      hi: "जब मैं परेशान होता/होती हूँ, तो जल्दी ही शांत होकर आगे बढ़ जाता/जाती हूँ।"
+  # asūyaka, finding fault with others' merits (CS Sha 4.38 Asura, Preta; its absence in 4.37 Gandharva)
+  - id: Q-EMO-06
+    domain: emotion
+    text:
+      en: "When someone else does well, my mind goes to their flaws."
+      hi: "जब कोई दूसरा अच्छा करता है, तो मेरा ध्यान उसकी कमियों पर चला जाता है।"
+
+  # ── Behaviour with others ──
+  - id: Q-BEH-01
+    domain: behaviour
+    text:
+      en: "I share what I have (time, food, help) without expecting anything back."
+      hi: "मैं अपना समय, भोजन या मदद बिना किसी बदले की उम्मीद के बाँटता/बाँटती हूँ।"
+  - id: Q-BEH-02
+    domain: behaviour
+    text:
+      en: "I stay honest even when a small lie would be easier."
+      hi: "छोटा-सा झूठ आसान होने पर भी मैं सच ही बोलता/बोलती हूँ।"
+  - id: Q-BEH-03
+    domain: behaviour
+    text:
+      en: "I like to be in charge and have others follow my lead."
+      hi: "मुझे नेतृत्व करना और दूसरों से अपनी बात मनवाना पसंद है।"
+  - id: Q-BEH-04
+    domain: behaviour
+    text:
+      en: "When someone hurts me, I want them to feel it too."
+      hi: "जब कोई मुझे चोट पहुँचाता है, तो मैं चाहता/चाहती हूँ कि उसे भी वैसा ही महसूस हो।"
+  - id: Q-BEH-05
+    domain: behaviour
+    text:
+      en: "I treat people the same way, whatever their status."
+      hi: "मैं सभी लोगों से एक जैसा व्यवहार करता/करती हूँ, चाहे उनका पद कुछ भी हो।"
+  - id: Q-BEH-06
+    domain: behaviour
+    text:
+      en: "I stand up for what is right, even when it costs me."
+      hi: "नुकसान होने पर भी मैं सही बात के लिए खड़ा/खड़ी होता/होती हूँ।"
+  # atithivrata, care for guests (CS Sha 4.37 Arsha)
+  - id: Q-BEH-07
+    domain: behaviour
+    text:
+      en: "I enjoy having guests and making sure they are well looked after."
+      hi: "मुझे मेहमानों का आना और उनका अच्छी तरह ख़याल रखना अच्छा लगता है।"
+
+  # ── Motivation and activity ──
+  - id: Q-MOT-01
+    domain: motivation
+    text:
+      en: "I am energetic and like to take the initiative."
+      hi: "मैं ऊर्जावान हूँ और पहल करना पसंद करता/करती हूँ।"
+  - id: Q-MOT-02
+    domain: motivation
+    text:
+      en: "Recognition, status or winning matters a lot to me."
+      hi: "पहचान, प्रतिष्ठा या जीतना मेरे लिए बहुत मायने रखता है।"
+  - id: Q-MOT-03
+    domain: motivation
+    text:
+      en: "I often feel too sluggish to start things, even ones I want to do."
+      hi: "मैं अक्सर इतना सुस्त महसूस करता/करती हूँ कि मनचाहे काम भी शुरू नहीं कर पाता/पाती।"
+  - id: Q-MOT-04
+    domain: motivation
+    text:
+      en: "I am drawn to music, art, dance, poetry or stories."
+      hi: "मुझे संगीत, कला, नृत्य, कविता या कहानियाँ बहुत आकर्षित करती हैं।"
+  - id: Q-MOT-05
+    domain: motivation
+    text:
+      en: "I do things because they are right, not only for the reward."
+      hi: "मैं काम इसलिए करता/करती हूँ क्योंकि वे सही हैं, केवल इनाम के लिए नहीं।"
+
+  # ── Self-control ──
+  - id: Q-SLF-01
+    domain: self_control
+    text:
+      en: "When I decide to, I can resist temptations like junk food or endless scrolling."
+      hi: "जब मैं ठान लेता/लेती हूँ, तो जंक फ़ूड या लगातार स्क्रॉलिंग जैसे प्रलोभनों से बच सकता/सकती हूँ।"
+  - id: Q-SLF-02
+    domain: self_control
+    text:
+      en: "I often eat more than I need, or crave food between meals."
+      hi: "मैं अक्सर ज़रूरत से ज़्यादा खाता/खाती हूँ या भोजन के बीच में भी कुछ खाने की इच्छा होती है।"
+  - id: Q-SLF-03
+    domain: self_control
+    text:
+      en: "I say things in anger that I regret later."
+      hi: "गुस्से में मैं ऐसी बातें कह देता/देती हूँ जिन पर बाद में पछतावा होता है।"
+  - id: Q-SLF-04
+    domain: self_control
+    text:
+      en: "I think before I spend money or make promises."
+      hi: "पैसे खर्च करने या वादा करने से पहले मैं सोचता/सोचती हूँ।"
+  - id: Q-SLF-05
+    domain: self_control
+    text:
+      en: "Once I start watching, gaming or scrolling, it is hard for me to stop."
+      hi: "एक बार देखना, गेम खेलना या स्क्रॉल करना शुरू करूँ, तो रुकना मुश्किल हो जाता है।"
+
+  # ── Lifestyle tendencies ──
+  - id: Q-LIF-01
+    domain: lifestyle
+    text:
+      en: "I like a regular routine for waking, eating and sleeping."
+      hi: "मुझे उठने, खाने और सोने की नियमित दिनचर्या पसंद है।"
+  - id: Q-LIF-02
+    domain: lifestyle
+    text:
+      en: "I sleep more than I need and still wake up feeling heavy."
+      hi: "मैं ज़रूरत से ज़्यादा सोता/सोती हूँ, फिर भी उठने पर भारीपन महसूस होता है।"
+  - id: Q-LIF-03
+    domain: lifestyle
+    text:
+      en: "I keep my body, room and belongings clean and in order."
+      hi: "मैं अपने शरीर, कमरे और सामान को साफ़ और व्यवस्थित रखता/रखती हूँ।"
+  - id: Q-LIF-04
+    domain: lifestyle
+    text:
+      en: "I enjoy comfort and luxury: good clothes, nice places, fine food."
+      hi: "मुझे आराम और विलासिता पसंद है, जैसे अच्छे कपड़े, सुंदर जगहें और बढ़िया भोजन।"
+  - id: Q-LIF-05
+    domain: lifestyle
+    text:
+      en: "I do things on time and stick to rules and schedules."
+      hi: "मैं काम समय पर करता/करती हूँ और नियमों व समय-सारणी का पालन करता/करती हूँ।"
+  # prāptakārin, acting when the moment calls for it (CS Sha 4.37 Yamya)
+  - id: Q-LIF-06
+    domain: lifestyle
+    text:
+      en: "When something needs doing, I do it right away instead of putting it off."
+      hi: "जब कोई काम करना हो, तो मैं उसे टालने के बजाय तुरंत कर देता/देती हूँ।"

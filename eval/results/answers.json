@@ -1,0 +1,272 @@
+{
+  "content_version": "0.5.0",
+  "labels": "AI-drafted, not expert-reviewed (eval/questions.yaml)",
+  "summary": {
+    "questions": 37,
+    "routing_accuracy": 1.0,
+    "retrieval_questions": 27,
+    "hit_at_1": 0.852,
+    "hit_at_4": 0.926,
+    "mrr": 0.898
+  },
+  "routing_errors": [],
+  "retrieval": [
+    {
+      "id": "sleep-1",
+      "rank": 2,
+      "top": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "sleep-2",
+      "rank": 2,
+      "top": [
+        "CS-SHA-4.39.1",
+        "CS-SU-21.36",
+        "CS-SHA-4.38.2",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "sleep-3",
+      "rank": 1,
+      "top": [
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-VI-8.119"
+      ]
+    },
+    {
+      "id": "food-1",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "CS-SHA-4.39.3",
+        "BG-17.9",
+        "BG-17.10"
+      ]
+    },
+    {
+      "id": "food-2",
+      "rank": 1,
+      "top": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3"
+      ]
+    },
+    {
+      "id": "food-3",
+      "rank": 1,
+      "top": [
+        "CS-VI-1.24",
+        "AH-SU-2.11",
+        "CS-SHA-4.38.3"
+      ]
+    },
+    {
+      "id": "food-4",
+      "rank": 1,
+      "top": [
+        "BG-17.9",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-1.24"
+      ]
+    },
+    {
+      "id": "food-5",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "BG-17.10",
+        "CS-VI-1.24",
+        "BG-17.9"
+      ]
+    },
+    {
+      "id": "routine-1",
+      "rank": 1,
+      "top": [
+        "AH-SU-2.1",
+        "CS-SU-11.35",
+        "CS-SU-21.36",
+        "CS-SHA-4.37.4"
+      ]
+    },
+    {
+      "id": "exercise-1",
+      "rank": 1,
+      "top": [
+        "AH-SU-2.11",
+        "CS-SU-7.32",
+        "CS-SU-7.31",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "yoga-1",
+      "rank": 1,
+      "top": [
+        "YS-1.2",
+        "YS-2.46",
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "breath-1",
+      "rank": 1,
+      "top": [
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "breath-2",
+      "rank": 1,
+      "top": [
+        "YS-2.49"
+      ]
+    },
+    {
+      "id": "focus-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-1.58",
+        "CS-SHA-4.37.1",
+        "CS-SHA-4.37.2",
+        "CS-SHA-4.37.4"
+      ]
+    },
+    {
+      "id": "gunas-1",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.36",
+        "CS-SU-1.57",
+        "CS-SU-1.58",
+        "CS-SU-11.35"
+      ]
+    },
+    {
+      "id": "gunas-2",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.36",
+        "CS-VI-8.119",
+        "CS-SU-11.35",
+        "CS-SU-11.54"
+      ]
+    },
+    {
+      "id": "sattva-1",
+      "rank": 1,
+      "top": [
+        "BG-17.8",
+        "CS-SU-7.31",
+        "CS-SU-8.29",
+        "CS-SU-1.58"
+      ]
+    },
+    {
+      "id": "sattva-2",
+      "rank": 7,
+      "top": [
+        "CS-VI-8.119",
+        "CS-SHA-4.36",
+        "CS-SHA-4.40",
+        "CS-SHA-4.39.3"
+      ]
+    },
+    {
+      "id": "dosha-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-1.57",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-VI-8.119"
+      ]
+    },
+    {
+      "id": "types-1",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.40",
+        "YS-1.2",
+        "CS-SU-11.54",
+        "CS-SHA-4.36"
+      ]
+    },
+    {
+      "id": "types-2",
+      "rank": 1,
+      "top": [
+        "CS-SHA-4.37.7",
+        "CS-SU-21.36",
+        "CS-SHA-4.40"
+      ]
+    },
+    {
+      "id": "stress-1",
+      "rank": 1,
+      "top": [
+        "CS-VI-8.119",
+        "CS-SU-7.27",
+        "CS-SHA-4.39.2",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "anger-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.38.1",
+        "CS-SHA-4.37.1"
+      ]
+    },
+    {
+      "id": "anger-2",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.2",
+        "CS-SHA-4.37.5",
+        "CS-SHA-4.38.4"
+      ]
+    },
+    {
+      "id": "envy-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-7.27",
+        "CS-SHA-4.38.5",
+        "CS-SHA-4.38.3",
+        "CS-SHA-4.37.2"
+      ]
+    },
+    {
+      "id": "procrast-1",
+      "rank": 1,
+      "top": [
+        "CS-SU-8.27"
+      ]
+    },
+    {
+      "id": "kind-1",
+      "rank": 9,
+      "top": [
+        "CS-SU-11.54",
+        "YS-1.2",
+        "CS-VI-8.119",
+        "CS-SHA-4.36"
+      ]
+    }
+  ],
+  "answers": []
+}

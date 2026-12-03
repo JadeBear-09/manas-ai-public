@@ -1,0 +1,230 @@
+# Classical passages. This file is the source of truth; sources and licence: content/corpus/LICENSE.
+source_note: Allied classical texts cited for food, yoga and daily routine. IAST e-text from GRETIL (CC BY-NC-SA
+  4.0); Devanagari from Sanskrit Wikisource / gita dataset
+passages:
+- id: BG-17.8
+  text_name: Bhagavad Gita
+  section: Adhyaya
+  chapter: '17'
+  verse: '8'
+  sanskrit: |-
+    आयुःसत्त्वबलारोग्यसुखप्रीतिविवर्धनाः।
+    रस्याः स्निग्धाः स्थिरा हृद्या आहाराः सात्त्विकप्रियाः।।17.8।।
+  transliteration: |-
+    āyuḥsattvabalārogyasukhaprītivivardhanāḥ
+    rasyāḥ snigdhāḥ sthirā hṛdyā āhārāḥ sāttvikapriyāḥ
+  translation:
+    en: Foods that increase life, vitality, strength, health, happiness and delight, and that are tasty, unctuous,
+      substantial and pleasing to the heart, are dear to the sāttvika.
+    hi: आयु, सत्त्व, बल, आरोग्य, सुख और प्रीति को बढ़ाने वाले, रसयुक्त, स्निग्ध, स्थिर और मन को भाने वाले आहार सात्त्विक
+      व्यक्ति को प्रिय होते हैं।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://raw.githubusercontent.com/gita/gita/main/data/verse.json ; IAST: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm
+    (Bhg_17.008a/c = MBh 06,039.008)'
+  edition: Bhagavad Gita (Mahabharata 6.39), critical edition numbering
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - food
+  - ahara
+  - sattvic food
+  - sattva
+  - भोजन
+  - सात्त्विक
+- id: BG-17.9
+  text_name: Bhagavad Gita
+  section: Adhyaya
+  chapter: '17'
+  verse: '9'
+  sanskrit: |-
+    कट्वम्ललवणात्युष्णतीक्ष्णरूक्षविदाहिनः।
+    आहारा राजसस्येष्टा दुःखशोकामयप्रदाः।।17.9।।
+  transliteration: |-
+    kaṭvamlalavaṇātyuṣṇatīkṣṇarūkṣavidāhinaḥ
+    āhārā rājasasyeṣṭā duḥkhaśokāmayapradāḥ
+  translation:
+    en: Foods that are bitter, sour, salty, very hot, pungent, dry and burning are liked by the rājasa; they bring
+      pain, grief and illness.
+    hi: कड़वे, खट्टे, नमकीन, बहुत गर्म, तीखे, रूखे और दाह करने वाले आहार राजस व्यक्ति को प्रिय होते हैं; ये दुःख,
+      शोक और रोग देते हैं।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://raw.githubusercontent.com/gita/gita/main/data/verse.json ; IAST: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm
+    (Bhg_17.009a/c)'
+  edition: Bhagavad Gita (Mahabharata 6.39), critical edition numbering
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - food
+  - ahara
+  - spicy
+  - rajas
+  - भोजन
+  - राजस
+- id: BG-17.10
+  text_name: Bhagavad Gita
+  section: Adhyaya
+  chapter: '17'
+  verse: '10'
+  sanskrit: |-
+    यातयामं गतरसं पूति पर्युषितं च यत्।
+    उच्छिष्टमपि चामेध्यं भोजनं तामसप्रियम्।।17.10।।
+  transliteration: |-
+    yātayāmaṃ gatarasaṃ pūti paryuṣitaṃ ca yat
+    ucchiṣṭam api cāmedhyaṃ bhojanaṃ tāmasapriyam
+  translation:
+    en: Food that is stale, tasteless, putrid, kept overnight, left over and impure is dear to the tāmasa.
+    hi: जो भोजन बासी, रसहीन, दुर्गंधयुक्त, रात भर रखा हुआ, जूठा और अपवित्र हो, वह तामस व्यक्ति को प्रिय होता है।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://raw.githubusercontent.com/gita/gita/main/data/verse.json ; IAST: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm
+    (Bhg_17.010a/c)'
+  edition: Bhagavad Gita (Mahabharata 6.39), critical edition numbering
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - food
+  - ahara
+  - stale
+  - tamas
+  - भोजन
+  - तामस
+  - बासी
+- id: YS-1.2
+  text_name: Yoga Sutra of Patanjali
+  section: Samadhi Pada
+  chapter: '1'
+  verse: '2'
+  sanskrit: योगश्चित्तवृत्तिनिरोधः ॥ १.२ ॥
+  transliteration: yogaś cittavṛttinirodhaḥ
+  translation:
+    en: Yoga is the stilling of the movements of the mind.
+    hi: योग चित्त की वृत्तियों का निरोध है।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://sa.wikisource.org/wiki/योगसूत्रम्/पादः_१ ; IAST: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt
+    (ys_1.2; Āgāśe 1904 Ānandāśrama ed., input P. A. Maas)'
+  edition: Yogasūtra, ed. Āgāśe, Ānandāśrama 1904
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - yoga
+  - meditation
+  - mind
+  - stillness
+  - योग
+  - ध्यान
+- id: YS-2.46
+  text_name: Yoga Sutra of Patanjali
+  section: Sadhana Pada
+  chapter: '2'
+  verse: '46'
+  sanskrit: स्थिरसुखं आसनं ।। २.४६ ।।
+  transliteration: sthirasukham āsanam
+  translation:
+    en: Posture (āsana) should be steady and comfortable.
+    hi: आसन स्थिर और सुखद होना चाहिए।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://sa.wikisource.org/wiki/योगसूत्रम्/पादः_२ ; IAST: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt
+    (ys_2.46)'
+  edition: Yogasūtra, ed. Āgāśe, Ānandāśrama 1904
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - yoga
+  - asana
+  - posture
+  - आसन
+- id: YS-2.49
+  text_name: Yoga Sutra of Patanjali
+  section: Sadhana Pada
+  chapter: '2'
+  verse: '49'
+  sanskrit: तस्मिन्सति श्वासप्रश्वासयोर्गतिविच्छेदः प्राणायामः ।। २.४९ ।।
+  transliteration: tasmin sati śvāsapraśvāsayor gativicchedaḥ prāṇāyāmaḥ
+  translation:
+    en: Once posture is established, prāṇāyāma is the regulation of the flow of inhalation and exhalation.
+    hi: आसन सिद्ध होने पर श्वास और प्रश्वास की गति का नियमन प्राणायाम है।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://sa.wikisource.org/wiki/योगसूत्रम्/पादः_२ ; IAST: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_pataJjali-yogasUtra.txt
+    (ys_2.49)'
+  edition: Yogasūtra, ed. Āgāśe, Ānandāśrama 1904
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - yoga
+  - pranayama
+  - breathing
+  - breath
+  - प्राणायाम
+  - श्वास
+- id: AH-SU-2.1
+  text_name: Ashtanga Hridaya
+  section: Sutra Sthana
+  chapter: '2'
+  verse: '1'
+  sanskrit: |-
+    ब्राह्मे मुहूर्त उत्तिष्ठेत् स्वस्थो रक्षार्थम् आयुषः ।
+    शरीर-चिन्तां निर्वर्त्य कृत-शौच-विधिस् ततः ॥ १ ॥
+  transliteration: |-
+    brāhme muhūrta uttiṣṭhet svastho rakṣārtham āyuṣaḥ |
+    śarīracintāṃ nirvartya kṛtaśaucavidhis tataḥ || 1 ||
+  translation:
+    en: A healthy person should rise in brāhma muhūrta (before dawn) to protect life; having attended to the needs
+      of the body, they should then complete their cleansing routine.
+    hi: स्वस्थ व्यक्ति आयु की रक्षा के लिए ब्राह्म मुहूर्त में उठे; शरीर की आवश्यकताओं से निवृत्त होकर फिर शौच-विधि
+      पूरी करे।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://sa.wikisource.org/wiki/अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः_२ ; IAST: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt
+    (input R. P. Das and R. E. Emmerick)'
+  edition: Aṣṭāṅgahṛdaya of Vāgbhaṭa
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - dinacharya
+  - routine
+  - morning
+  - waking
+  - दिनचर्या
+  - सुबह
+- id: AH-SU-2.11
+  text_name: Ashtanga Hridaya
+  section: Sutra Sthana
+  chapter: '2'
+  verse: 11 (second half)
+  sanskrit: अर्ध-शक्त्या निषेव्यस् तु बलिभिः स्निग्ध-भोजिभिः ॥ ११ ॥
+  transliteration: ardhaśaktyā niṣevyas tu balibhiḥ snigdhabhojibhiḥ || 11 ||
+  translation:
+    en: Exercise should be taken to half of one's strength by those who are strong and eat unctuous food.
+    hi: बलवान और स्निग्ध भोजन करने वाले व्यक्तियों को व्यायाम आधी शक्ति तक करना चाहिए।
+  translation_source: MANAS-AI team draft (English and Hindi), pending review by the BAMS members
+  sanskrit_source: 'IAST e-text from GRETIL (CC BY-NC-SA 4.0); Devanagari from Sanskrit Wikisource / gita dataset
+    · Devanagari: https://sa.wikisource.org/wiki/अष्टाङ्गहृदयम्/सूत्रस्थानम्/अध्यायः_२ ; IAST: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/plaintext/sa_vAgbhaTa-aSTAGgahRdayasUtra.txt'
+  edition: Aṣṭāṅgahṛdaya of Vāgbhaṭa
+  commentary: null
+  license: CC-BY-NC-SA-4.0
+  verification_status: unverified
+  verified_by: null
+  tags:
+  - exercise
+  - vyayama
+  - half strength
+  - व्यायाम

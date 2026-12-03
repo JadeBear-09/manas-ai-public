@@ -1,0 +1,54 @@
+# Decision rules for turning scores into a result. Prototype values, tuned 2026-11-29 so that uniform random
+# answers rarely get a "clear" type while noisy ideal profiles mostly do (api/tests/test_scoring.py).
+# To be recalibrated on pilot data.
+
+version: "0.3.0"
+status: draft
+
+guna:
+  # If the top two Guna scores are within this gap, both Gunas are treated as co-dominant,
+  # and types from both are considered.
+  co_dominant_margin: 0.05
+
+type_match:
+  # similarity = 1 − weighted mean absolute difference between the user's facet levels and
+  # the type profile, over the facets the profile lists.
+  clear_min_similarity: 0.86     # best match must be at least this similar
+  clear_min_margin: 0.04         # and this far ahead of the runner-up to be "clear"
+  mixed_min_similarity: 0.80     # otherwise, if the top two are both above this → "mixed"
+  # anything below mixed_min_similarity → "unclear"
+  # Facets the type lists as very high/low (≥0.8 or ≤0.2) count double: they are what defines it.
+  salient_high: 0.8
+  salient_low: 0.2
+  salient_weight: 2.0
+
+quality:
+  # Share of identical answers above which we flag possible straight-lining.
+  straightline_max_same_ratio: 0.85
+  # Median seconds per item below which we flag "answered very fast".
+  min_median_seconds_per_item: 1.5
+  # Pairs of items that say opposite things. Agreeing (≥4) or disagreeing (≤2) with both
+  # is counted as one inconsistency.
+  opposite_pairs:
+    - [Q-DHR-01, Q-DHR-04]
+    - [Q-EMO-01, Q-EMO-05]
+    - [Q-SLF-01, Q-SLF-05]
+  max_inconsistent_pairs: 1
+  # Minimum share of items answered for a result to be computed at all.
+  min_answered_ratio: 0.9
+
+# Adaptive questionnaire (api/src/manas_ai/scoring/adaptive.py). The next question is the one whose
+# answer is expected to narrow the sixteen types down the most, and the questionnaire stops once the
+# rule engine's result is settled. It never changes how the result is computed.
+# Measured by eval/adaptive.py (agreement with the full questionnaire, questions asked).
+# Off: stopping early turned about a third of blends (e.g. Kaubera / Gandharva) into a single
+# type. Everyone answers all items again. The code and the settings below stay for pilot data (P6).
+adaptive:
+  enabled: false
+  # Never stop before this many answers.
+  min_items: 20
+  # The same type must have led the engine's result for this many answers in a row.
+  stable_for: 4
+  # How far (on the 0..1 answer scale) a person's answer is assumed to vary around the answer
+  # their type predicts. Larger = more cautious selection.
+  answer_sd: 0.25

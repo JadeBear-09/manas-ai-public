@@ -1,0 +1,9 @@
+name: MANAS-AI content
+content_version: "0.6.0"
+languages: [en, hi]
+default_language: en
+# Set to true only after the BAMS reviewers sign off every file below as `reviewed` or `validated`.
+validated: false
+notice:
+  en: "Prototype. The questionnaire and scoring are drafts awaiting expert review and validation."
+  hi: "प्रोटोटाइप। प्रश्नावली और स्कोरिंग अभी प्रारूप हैं और विशेषज्ञ समीक्षा व सत्यापन की प्रतीक्षा में हैं।"

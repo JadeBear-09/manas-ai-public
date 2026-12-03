@@ -1,0 +1,23 @@
+MANAS-AI
+Copyright 2026 The MANAS-AI authors.
+
+The source code in this repository is licensed under the Apache License, Version 2.0 (see LICENSE).
+Some parts are licensed differently:
+
+- content/corpus/ (classical passages and the team's renderings of them): CC BY-NC-SA 4.0.
+  See content/corpus/LICENSE.
+- web/src/fonts/ (Inter, Fraunces, Noto Sans Devanagari, Tiro Devanagari Sanskrit): SIL Open Font License 1.1.
+  See web/src/fonts/licenses/.
+
+Third-party material and attribution:
+
+- AyurParam (bharatgenai/AyurParam) by BharatGen, IIT Bombay, licensed under the Apache License 2.0.
+  MANAS-AI calls the model over an API; its weights are not included in this repository.
+  https://huggingface.co/bharatgenai/AyurParam
+- Charak Samhita New Edition, https://www.carakasamhitaonline.com, CC BY-NC-SA 4.0.
+  Sanskrit verse text following the edition of Vaidya Jadavji Trikamji Acharya.
+- GRETIL, Göttingen Register of Electronic Texts in Indian Languages, https://gretil.sub.uni-goettingen.de,
+  CC BY-NC-SA 4.0.
+- Sanskrit Wikisource, https://sa.wikisource.org, CC BY-SA.
+- gita/gita dataset, https://github.com/gita/gita, the Unlicense.
+- Fonts repackaged by Fontsource, https://fontsource.org, SIL Open Font License 1.1.
